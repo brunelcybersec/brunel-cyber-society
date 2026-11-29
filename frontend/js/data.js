@@ -167,6 +167,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "29 nov 2026",
+      title: "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      desc:  "Indian cybersecurity startup Matters.AI has raised $12 million (₹115 crore) in a pre-Series A round—reportedly India’s largest in the sector—bringing its total funding to $18.25 million (₹175 crore), to address a…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!hfj2!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F447ca41b-a7c9-4419-92e6-a16f38a0b2c9_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/mattersai-lands-indias-largest-cybersecurity"
+    },
+    {
       date:  "28 nov 2026",
       title: "As Test Takers Turn to AI, Exam Security Plays Catch-Up",
       desc:  "Certifications remain a key way for employers to validate IT skills and keep pace with industry and compliance requirements, but AI is increasingly undermining confidence in whether exam results reflect genuine…",
@@ -237,15 +246,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!_9GN!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33ccd684-12de-496a-b078-0d9915b3dc4c_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/critical-php-flaws-allow-code-execution"
-    },
-    {
-      date:  "19 nov 2026",
-      title: "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
-      desc:  "A newly disclosed, critical vulnerability in OpenJDK—dubbed Java4Shell (CVE-2026-114938, CVSS 9.2)—can let unauthenticated attackers achieve remote code execution or leak sensitive memory through a bug in OpenJDK’s…",
-      tag:   "vuln",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!w2M6!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F005defaf-dca8-4842-8201-47487b40b188_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/java4shell-flaw-threatens-global"
     }
   ],
   /* CYBERTUTOR:END */
