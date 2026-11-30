@@ -167,6 +167,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "30 nov 2026",
+      title: "NIST Finalizes Post-Quantum Cryptography Guidance, GAO Offers a Reality Check",
+      desc:  "Nation-state attackers may steal encrypted medical records, government communications, and trade secrets today with the expectation of decrypting them later once sufficiently powerful quantum computers can break…",
+      tag:   "crypto",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!fT59!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa96fa498-4be2-4801-8c56-558d1feef9e5_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/nist-finalizes-post-quantum-cryptography"
+    },
+    {
       date:  "29 nov 2026",
       title: "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       desc:  "Indian cybersecurity startup Matters.AI has raised $12 million (₹115 crore) in a pre-Series A round—reportedly India’s largest in the sector—bringing its total funding to $18.25 million (₹175 crore), to address a…",
@@ -237,15 +246,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!v1NU!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe189ed7-2796-4e08-999a-17df1bd7da43_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/qwen-incidents-show-self-hosted-ai"
-    },
-    {
-      date:  "20 nov 2026",
-      title: "Critical PHP Flaws Allow Code Execution, But Don't Panic 'PHP2Shell'-Style",
-      desc:  "The PHP team’s 19 November security update patches vulnerabilities across all supported PHP versions, including seven critical flaws (CVSS 9.2), but experts say the real-world risk is more nuanced than last month’s…",
-      tag:   "vuln",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!_9GN!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33ccd684-12de-496a-b078-0d9915b3dc4c_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/critical-php-flaws-allow-code-execution"
     }
   ],
   /* CYBERTUTOR:END */
