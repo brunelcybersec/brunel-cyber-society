@@ -69,6 +69,26 @@ window.SITE_DATA = {
       tag:   "hackathon",
       tone:  "warm",
       date:  "2026-10-28"
+    },
+    {
+      when:  "Wed 9 Dec",
+      where: "10:00am - 6:00pm",
+      title: "Winter Agentic Hackathon 2026",
+      desc:  "Our Global Challenge Hackathon: spend one day building an application with your favourite AI tools. Teams of 4-5 (come solo and we'll match you), free food and drinks, and certificates for the winners. Only 50 places, one ticket per person.",
+      tag:   "hackathon",
+      tone:  "warm",
+      date:  "2026-12-09",
+      start: "10:00",
+      end:   "18:00",
+      location: "Michael Sterling 357, Brunel University London",
+      preview: {
+        pill:  "hackathon",
+        cap:   "GLOBAL CHALLENGE HACKATHON",
+        title: "Winter Agentic Hackathon 2026",
+        desc:  "Build with AI agents in one full day at Michael Sterling 357. Teams of 4-5, 5-minute pitches, free food and drinks, and certificates for the winners. Free entry, only 50 places, so book your ticket on Eventbrite.",
+        img:   "/assets/events/winter-agentic-hackathon-2026.jpg",
+        link:  "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
+      }
     }
   ],
 
