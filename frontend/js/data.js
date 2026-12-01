@@ -86,11 +86,35 @@ window.SITE_DATA = {
         cap:   "GLOBAL CHALLENGE HACKATHON",
         title: "Winter Agentic Hackathon 2026",
         desc:  "Build with AI agents in one full day at Michael Sterling 357. Teams of 4-5, 5-minute pitches, free food and drinks, and certificates for the winners. Free entry, only 50 places, so book your ticket on Eventbrite.",
-        img:   "/assets/events/winter-agentic-hackathon-2026.jpg",
+        img:   "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
         link:  "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
       }
     }
   ],
+
+    /* ----------------------------------------------------------
+     EVENT POP-UP  (homepage)
+     ----------------------------------------------------------
+     A pop-up that advertises one upcoming event. It shows once per
+     visit on the homepage, after the boot screen, and stops by itself
+     after the end of the 'until' date ("YYYY-MM-DD").
+     - To turn it off early: set show: false
+     - For a new event: change the text, the image and the until date
+     - link: where the main button goes (an https:// link or a /page)
+     - imgAlt: a short description of the image for screen readers
+     ---------------------------------------------------------- */
+  popup: {
+    show:   true,
+    until:  "2026-12-09",
+    label:  "GLOBAL CHALLENGE HACKATHON",
+    title:  "Winter Agentic Hackathon 2026",
+    when:   "Wed 9 Dec · 10am - 6pm · Michael Sterling 357",
+    text:   "Spend one day building an application with your favourite AI tools. Teams of 4-5 (come solo and we'll match you), free food and drinks, and certificates for the winners. Only 50 places, one ticket per person.",
+    img:    "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
+    imgAlt: "Winter Agentic Hackathon 2026 poster: build with AI agents, only 50 places",
+    button: "Book your free ticket",
+    link:   "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
+  },
 
   /* ----------------------------------------------------------
      CALENDAR  (events page)
