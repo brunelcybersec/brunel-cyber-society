@@ -85,7 +85,7 @@
       else root.removeAttribute('data-theme');
       /* storage can throw (private mode, blocked site data); the theme still
          switches for this page view, it just isn't remembered */
-      try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+      try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) { }
       paint();
       /* waves.js listens for this to recolour the canvas */
       document.dispatchEvent(new CustomEvent('themechange'));
@@ -255,11 +255,34 @@
   const guideHref = (navSafe ? navSafe.getAttribute('href') : '/pages/security-basics.html') + '#phishing';
   const onSafePage = !!document.getElementById('phishing');
 
+  /**
+ * Run a function once the boot screen (preloader.js) has finished, so a
+ * pop-up never appears on top of it. preloader.js has no event to listen
+ * for, so a MutationObserver watches for its signs of finishing: the
+ * "pl-done" class being added, or the element being removed from <body>.
+ * @param {function(): void} fn
+ **/
+  const afterBootScreen = function (fn) {
+    const pl = document.getElementById('preloader');
+    if (!pl || !pl.isConnected || pl.classList.contains('pl-done')) {
+      setTimeout(fn, 900);
+      return;
+    }
+    const mo = new MutationObserver(function () {
+      if (!pl.isConnected || pl.classList.contains('pl-done')) {
+        mo.disconnect();
+        setTimeout(fn, 700);
+      }
+    });
+    mo.observe(pl, { attributes: true, attributeFilter: ['class'] });
+    mo.observe(document.body, { childList: true });
+  };
+
   /* pop-up: homepage only, once per visit, after the boot screen has gone.
      sessionStorage is cleared when the tab closes, so "once per visit" means
      once per tab session, not once forever. */
   if (PHISHING_ALERT && canDialog && document.body.classList.contains('home') &&
-      !storage(sessionStorage, 'phAlertSeen')) {
+    !storage(sessionStorage, 'phAlertSeen')) {
     const pop = document.createElement('dialog');
     pop.className = 'ph-pop';
     pop.setAttribute('aria-labelledby', 'ph-pop-title');
@@ -267,22 +290,22 @@
        <form method="dialog"> buttons close the dialog without any JS. */
     pop.innerHTML =
       '<div class="ph-pop-top">' +
-        '<p class="ph-live"><span class="ph-dot" aria-hidden="true"></span>PHISHING ALERT <span class="date">· 23 Oct 2026</span></p>' +
-        '<form method="dialog"><button class="ph-x" aria-label="Close alert">' + X_ICON + '</button></form>' +
+      '<p class="ph-live"><span class="ph-dot" aria-hidden="true"></span>PHISHING ALERT <span class="date">· 23 Oct 2026</span></p>' +
+      '<form method="dialog"><button class="ph-x" aria-label="Close alert">' + X_ICON + '</button></form>' +
       '</div>' +
       '<div class="ph-pop-body">' +
-        '<h2 id="ph-pop-title">Phishing emails are targeting Brunel students</h2>' +
-        '<p class="ph-lede">Brunel IT Security has warned about emails posing as training, career or "opportunity" offers that push you to click, register or reply fast.</p>' +
-        '<ol class="ph-steps">' +
-          '<li><span><strong>Don\'t click or share details</strong> unless you\'re sure it\'s genuine.</span></li>' +
-          '<li><span><strong>Don\'t trust the logo.</strong> Brunel branding is easy to fake.</span></li>' +
-          '<li><span><strong>Report it</strong> with the Report Phishing button in Outlook.</span></li>' +
-          '<li><span><strong>Already clicked?</strong> Contact the Brunel IT Service Desk.</span></li>' +
-        '</ol>' +
-        '<form method="dialog" class="ph-actions">' +
-          '<a class="btn solid ph-guide">How to spot phishing &rarr;</a>' +
-          '<button class="btn ghost-btn" autofocus>Got it</button>' +
-        '</form>' +
+      '<h2 id="ph-pop-title">Phishing emails are targeting Brunel students</h2>' +
+      '<p class="ph-lede">Brunel IT Security has warned about emails posing as training, career or "opportunity" offers that push you to click, register or reply fast.</p>' +
+      '<ol class="ph-steps">' +
+      '<li><span><strong>Don\'t click or share details</strong> unless you\'re sure it\'s genuine.</span></li>' +
+      '<li><span><strong>Don\'t trust the logo.</strong> Brunel branding is easy to fake.</span></li>' +
+      '<li><span><strong>Report it</strong> with the Report Phishing button in Outlook.</span></li>' +
+      '<li><span><strong>Already clicked?</strong> Contact the Brunel IT Service Desk.</span></li>' +
+      '</ol>' +
+      '<form method="dialog" class="ph-actions">' +
+      '<a class="btn solid ph-guide">How to spot phishing &rarr;</a>' +
+      '<button class="btn ghost-btn" autofocus>Got it</button>' +
+      '</form>' +
       '</div>';
     pop.querySelector('.ph-guide').setAttribute('href', guideHref);
     document.body.appendChild(pop);
@@ -296,23 +319,78 @@
       storage(sessionStorage, 'phAlertSeen', '1');
       pop.showModal();
     };
-    /* Wait for the boot screen (preloader.js) to finish so the two don't
-       overlap. preloader.js has no event to listen for, so a MutationObserver
-       watches for its signs of finishing: the "pl-done" class being added,
-       or the element being removed from <body>. */
-    const pl = document.getElementById('preloader');
-    if (!pl || !pl.isConnected || pl.classList.contains('pl-done')) {
-      setTimeout(show, 900);
+    afterBootScreen(show);
+  }
+
+  /* ----- event pop-up (homepage) ----- */
+  /* The words, image and dates live in data.js (popup:), so the committee can
+     change them without touching this file. Homepage only, once per visit,
+     after the boot screen, until the end of its 'until' date. Skipped while
+     the phishing pop-up is running so the two never stack. */
+  const EP = window.SITE_DATA && window.SITE_DATA.popup;
+  /* "YYYY-MM-DD" -> the last second of that day, in the visitor's time zone */
+  const epEnd = EP && /^\d{4}-\d{2}-\d{2}$/.test(EP.until || '')
+    ? new Date(EP.until + 'T23:59:59') : null;
+  /* one key per pop-up, so a new event shows even to people who closed the last one */
+  const epKey = EP ? 'eventPopSeen:' + EP.until + ':' + (EP.title || '') : '';
+  if (EP && EP.show && epEnd && new Date() <= epEnd && canDialog && !PHISHING_ALERT &&
+    document.body.classList.contains('home') && !storage(sessionStorage, epKey)) {
+    const ep = document.createElement('dialog');
+    ep.className = 'ph-pop ev-pop';
+    ep.setAttribute('aria-labelledby', 'ev-pop-title');
+    /* fixed markup only; every value from data.js is added below with
+       textContent or setAttribute, so it can never inject HTML */
+    ep.innerHTML =
+      '<div class="ph-pop-top">' +
+      '<p class="ph-live"><span class="ph-dot" aria-hidden="true"></span><span class="ev-pop-label"></span></p>' +
+      '<form method="dialog"><button class="ph-x" aria-label="Close event pop-up">' + X_ICON + '</button></form>' +
+      '</div>' +
+      '<img class="ev-pop-img" alt="" decoding="async">' +
+      '<div class="ph-pop-body">' +
+      '<h2 id="ev-pop-title"></h2>' +
+      '<p class="ev-pop-when"></p>' +
+      '<p class="ph-lede"></p>' +
+      '<form method="dialog" class="ph-actions">' +
+      '<a class="btn solid ev-pop-book"></a>' +
+      '<button class="btn ghost-btn" autofocus>Maybe later</button>' +
+      '</form>' +
+      '</div>';
+    ep.querySelector('.ev-pop-label').textContent = EP.label || 'upcoming event';
+    ep.querySelector('#ev-pop-title').textContent = EP.title || '';
+    ep.querySelector('.ev-pop-when').textContent = EP.when || '';
+    ep.querySelector('.ph-lede').textContent = EP.text || '';
+
+    const epImg = ep.querySelector('.ev-pop-img');
+    if (EP.img) {
+      epImg.setAttribute('src', EP.img);
+      epImg.setAttribute('alt', EP.imgAlt || '');
     } else {
-      const mo = new MutationObserver(function () {
-        if (!pl.isConnected || pl.classList.contains('pl-done')) {
-          mo.disconnect();
-          setTimeout(show, 700);
-        }
-      });
-      mo.observe(pl, { attributes: true, attributeFilter: ['class'] });
-      mo.observe(document.body, { childList: true });
+      epImg.remove();
     }
+
+    /* only https:// links or pages on this site, never javascript: or similar */
+    const book = ep.querySelector('.ev-pop-book');
+    const epLink = /^https:\/\//i.test(EP.link || '') || /^\/(?!\/)/.test(EP.link || '')
+      ? EP.link : '/pages/events.html';
+    book.setAttribute('href', epLink);
+    book.textContent = (EP.button || 'Find out more') + (/^https:/i.test(epLink) ? ' \u2197' : ' \u2192');
+    if (/^https:/i.test(epLink)) {
+      book.setAttribute('target', '_blank');
+      book.setAttribute('rel', 'noopener');
+    }
+    /* close this pop-up first, so the "leaving brunelcs.org" check below
+       opens on its own instead of stacking on top of it */
+    book.addEventListener('click', function () { ep.close(); });
+
+    document.body.appendChild(ep);
+    /* clicking the blurred area outside the box closes it */
+    ep.addEventListener('click', function (e) { if (e.target === ep) ep.close(); });
+
+    afterBootScreen(function () {
+      if (ep.open) return;
+      storage(sessionStorage, epKey, '1');
+      ep.showModal();
+    });
   }
 
   /* banner: every page except stay-safe; the X hides it on this device for good */
@@ -324,7 +402,7 @@
     bar.innerHTML =
       '<span class="ph-live"><span class="ph-dot" aria-hidden="true"></span>PHISHING ALERT</span>' +
       '<p class="ph-b-text"><strong>Fake training and career emails are targeting Brunel students.</strong>' +
-        '<span class="ph-b-more"> Don\'t click or reply unless you\'re sure.</span></p>' +
+      '<span class="ph-b-more"> Don\'t click or reply unless you\'re sure.</span></p>' +
       '<a class="ph-b-link">How to spot them &rarr;</a>' +
       '<button class="ph-x" type="button" aria-label="Dismiss phishing warning">' + X_ICON + '</button>';
     /* set via setAttribute, not string concatenation, so the href can never break out of the markup */
@@ -383,17 +461,17 @@
     dlg.setAttribute('aria-describedby', 'leave-desc leave-url');
     dlg.innerHTML =
       '<form method="dialog" class="leave-inner">' +
-        '<p class="leave-tag">// leaving brunelcs.org</p>' +
-        '<h2 id="leave-title">Check where this link goes</h2>' +
-        '<p id="leave-desc">You\'re about to open an external site. Read the address before you continue, the same way you would in an email.</p>' +
-        '<span class="leave-url" id="leave-url"></span>' +
-        '<p class="leave-tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5z"/><path d="M9 12l2 2 4-4"/></svg>' +
-          '<span>Phishing links copy real names. The part in bold is the site you\'ll actually land on.</span></p>' +
-        '<div class="leave-actions">' +
-          '<button class="btn solid" value="go">Open link &#8599;</button>' +
-          '<button class="btn ghost-btn" value="stay" autofocus>Stay here</button>' +
-        '</div>' +
-        '<label class="leave-skip"><input type="checkbox"> don\'t ask again on this device</label>' +
+      '<p class="leave-tag">// leaving brunelcs.org</p>' +
+      '<h2 id="leave-title">Check where this link goes</h2>' +
+      '<p id="leave-desc">You\'re about to open an external site. Read the address before you continue, the same way you would in an email.</p>' +
+      '<span class="leave-url" id="leave-url"></span>' +
+      '<p class="leave-tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5z"/><path d="M9 12l2 2 4-4"/></svg>' +
+      '<span>Phishing links copy real names. The part in bold is the site you\'ll actually land on.</span></p>' +
+      '<div class="leave-actions">' +
+      '<button class="btn solid" value="go">Open link &#8599;</button>' +
+      '<button class="btn ghost-btn" value="stay" autofocus>Stay here</button>' +
+      '</div>' +
+      '<label class="leave-skip"><input type="checkbox"> don\'t ask again on this device</label>' +
       '</form>';
     document.body.appendChild(dlg);
     /* tapping the dimmed backdrop counts as "Stay here" (returnValue stays ''),

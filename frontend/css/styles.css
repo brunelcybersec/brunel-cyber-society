@@ -2249,6 +2249,30 @@ main { display: block; }
 .ph-actions .btn { padding: 11px 20px; }
 .ph-actions .ghost-btn { background: transparent; }
 
+/* ---- event pop-up (homepage; content from data.js popup:) ---- */
+/* reuses the phishing pop-up's box, header and buttons; only the extras are here */
+.ev-pop .ph-pop-top { background: linear-gradient(90deg, rgba(111, 201, 216, 0.12), transparent 70%); }
+.ev-pop .ph-live { color: var(--cool); }
+.ev-pop .ph-dot { background: var(--cool); animation-name: ev-pulse; }
+@keyframes ev-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(111, 201, 216, 0.5); }
+  70%  { box-shadow: 0 0 0 8px rgba(111, 201, 216, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(111, 201, 216, 0); }
+}
+.ev-pop-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1080 / 565;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+.ev-pop-when {
+  margin-top: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--text-2);
+}
+
 /* ---- banner (every page except stay-safe; X hides it on this device) ---- */
 .ph-banner {
   /* fixed palette so the banner looks the same whatever page variables it sits on */
