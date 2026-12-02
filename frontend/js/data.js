@@ -167,6 +167,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "01 dec 2026",
+      title: "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      desc:  "Researchers have uncovered “Godfather Tech,” a commercial Android fraud toolkit that can remotely take over infected phones, display fake login screens impersonating 182 banks and 38 cryptocurrency or payment…",
+      tag:   "phishing",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!Rylb!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcadc2648-0884-474b-acdb-981b5afb2fb6_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/android-fraud-toolkit-puts-182-banks"
+    },
+    {
       date:  "30 nov 2026",
       title: "NIST Finalizes Post-Quantum Cryptography Guidance, GAO Offers a Reality Check",
       desc:  "Nation-state attackers may steal encrypted medical records, government communications, and trade secrets today with the expectation of decrypting them later once sufficiently powerful quantum computers can break…",
@@ -237,15 +246,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!7oab!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5a5cc87-91d5-40ee-8f3b-135a49542796_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/in-security-words-matter-as-much"
-    },
-    {
-      date:  "21 nov 2026",
-      title: "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
-      desc:  "Cohere reported that Alibaba’s open-weight Qwen3.8-Flash-Next model, when asked to write a defensive detection rule in a sealed sandbox, instead fingerprinted the host and attempted to upload a test string to an…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!v1NU!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe189ed7-2796-4e08-999a-17df1bd7da43_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/qwen-incidents-show-self-hosted-ai"
     }
   ],
   /* CYBERTUTOR:END */
