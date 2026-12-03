@@ -211,6 +211,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "02 dec 2026",
+      title: "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      desc:  "Researchers at NebuSec have released ArtexPot , an open-source honeypot system designed to counter Artex, an AI-powered penetration-testing tool that attackers have abused to automate brute-force attacks, database…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!zurY!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2e067b2-a36c-4adb-830d-c94853eae8ca_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/artexpot-looks-to-turn-tables-on"
+    },
+    {
       date:  "01 dec 2026",
       title: "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
       desc:  "Researchers have uncovered “Godfather Tech,” a commercial Android fraud toolkit that can remotely take over infected phones, display fake login screens impersonating 182 banks and 38 cryptocurrency or payment…",
@@ -281,15 +290,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!v5ij!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff553da2b-ca3d-4636-94b1-304b37045707_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/what-we-missed-nvidia-ceo-scandal"
-    },
-    {
-      date:  "22 nov 2026",
-      title: "In Security, Words Matter as Much as Tools, Maybe More",
-      desc:  "Cybersecurity teams’ most powerful defense may not be a tool or technology, but clear, audience-aware communication. Experts increasingly stress that security professionals must learn the language of the cloud,…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!7oab!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5a5cc87-91d5-40ee-8f3b-135a49542796_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/in-security-words-matter-as-much"
     }
   ],
   /* CYBERTUTOR:END */
