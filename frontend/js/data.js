@@ -211,6 +211,24 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "04 dec 2026",
+      title: "UK to Ban Ransom Payments & Mandate Incident Reporting",
+      desc:  "The UK government is introducing a first-of-its-kind ban on ransomware payments by public sector bodies and critical national infrastructure providers, alongside mandatory reporting rules for medium and large…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!wN8T!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89821371-a965-42e0-ab71-d2f4e3cddd39_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/uk-to-ban-ransom-payments-and-mandate"
+    },
+    {
+      date:  "03 dec 2026",
+      title: "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      desc:  "Microsoft has linked an intrusion at an unnamed internet service provider to the AI-powered offensive-security framework CyberStrikeAI, finding that the attacker exploited a custom PHP application, rapidly inspected…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!p2ZI!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F988e2ddd-dfd9-47c8-9c82-f83977df5068_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/fast-but-noisy-cyberstrikeai-assisted"
+    },
+    {
       date:  "02 dec 2026",
       title: "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
       desc:  "Researchers at NebuSec have released ArtexPot , an open-source honeypot system designed to counter Artex, an AI-powered penetration-testing tool that attackers have abused to automate brute-force attacks, database…",
@@ -272,24 +290,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!PG85!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2e3727f-c2ac-452c-919e-c9b885063ab3_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/webworm-apt-slithers-into-networks"
-    },
-    {
-      date:  "24 nov 2026",
-      title: "US Cyber Director Pick Signals Shift Toward Expertise",
-      desc:  "President Trump has appointed Kirsten Davies, the Defense Department’s chief information officer, as acting US National Cyber Director, replacing Sean Cairncross amid recent major public- and private-sector outages.…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!W6V_!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98d34e3d-ce1d-4442-a855-dc90e6686764_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/us-cyber-director-pick-signals-shift"
-    },
-    {
-      date:  "23 nov 2026",
-      title: "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-      desc:  "AI companies are increasingly attractive targets for both nation-state espionage and conventional cyber threats, as illustrated by reports that Nvidia CEO Jensen Huang was targeted through an alleged “honey trap”…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!v5ij!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff553da2b-ca3d-4636-94b1-304b37045707_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/what-we-missed-nvidia-ceo-scandal"
     }
   ],
   /* CYBERTUTOR:END */
