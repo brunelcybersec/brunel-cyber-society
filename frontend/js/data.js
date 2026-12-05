@@ -211,6 +211,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "05 dec 2026",
+      title: "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      desc:  "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!_T68!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7dfbdc3-584b-4ee7-8603-e2df053e1551_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/pressure-mounts-for-pqc-migration"
+    },
+    {
       date:  "04 dec 2026",
       title: "UK to Ban Ransom Payments & Mandate Incident Reporting",
       desc:  "The UK government is introducing a first-of-its-kind ban on ransomware payments by public sector bodies and critical national infrastructure providers, alongside mandatory reporting rules for medium and large…",
@@ -281,15 +290,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!I45L!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6eb4581b-bceb-4524-a6ac-89fc10be7354_1904x1064.png",
       link:  "https://mohammedzuoriki.substack.com/p/attackers-target-net-developers-with"
-    },
-    {
-      date:  "25 nov 2026",
-      title: "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
-      desc:  "Webworm, a China-aligned cyber-espionage group that primarily targets government organisations in Europe, has reportedly developed a stealthier way to maintain long-term access to compromised networks by modifying…",
-      tag:   "malware",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!PG85!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2e3727f-c2ac-452c-919e-c9b885063ab3_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/webworm-apt-slithers-into-networks"
     }
   ],
   /* CYBERTUTOR:END */
