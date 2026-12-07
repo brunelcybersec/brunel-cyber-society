@@ -211,6 +211,24 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "07 dec 2026",
+      title: "AWS Announces New Continuum Capabilities to Boost AI Security",
+      desc:  "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!AzuC!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdff2c852-4122-42f1-8e14-56e43f599095_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
+    },
+    {
+      date:  "06 dec 2026",
+      title: "November's Outages Are a Resilience Wake-up Call",
+      desc:  "November’s major outages were not cyberattacks but a series of operational failures caused by authorized upgrades, patches, and configuration changes interacting with aging infrastructure and hidden dependencies,…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!2anL!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1ea5129-ef18-49d1-8a13-302f285136fc_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
+    },
+    {
       date:  "05 dec 2026",
       title: "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
       desc:  "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
@@ -272,24 +290,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!hfj2!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F447ca41b-a7c9-4419-92e6-a16f38a0b2c9_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/mattersai-lands-indias-largest-cybersecurity"
-    },
-    {
-      date:  "28 nov 2026",
-      title: "As Test Takers Turn to AI, Exam Security Plays Catch-Up",
-      desc:  "Certifications remain a key way for employers to validate IT skills and keep pace with industry and compliance requirements, but AI is increasingly undermining confidence in whether exam results reflect genuine…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!GTPB!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91fd8359-3856-49fd-833e-1b6dd6a1c81f_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/as-test-takers-turn-to-ai-exam-security"
-    },
-    {
-      date:  "27 nov 2026",
-      title: "Attackers Target .NET Developers With Poisoned Job Assessments",
-      desc:  "A coordinated supply-chain campaign is targeting Windows .NET developers through fake take-home coding assessments that embed malicious NuGet packages, mostly disguised as WinUI 3 and WPF button controls. Socket…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!I45L!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6eb4581b-bceb-4524-a6ac-89fc10be7354_1904x1064.png",
-      link:  "https://mohammedzuoriki.substack.com/p/attackers-target-net-developers-with"
     }
   ],
   /* CYBERTUTOR:END */
