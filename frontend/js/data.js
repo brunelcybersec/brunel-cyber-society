@@ -211,6 +211,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "08 dec 2026",
+      title: "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      desc:  "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
+      tag:   "vuln",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!A-id!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46634c95-9726-4202-9b15-970e106a2422_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
+    },
+    {
       date:  "07 dec 2026",
       title: "AWS Announces New Continuum Capabilities to Boost AI Security",
       desc:  "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
@@ -281,15 +290,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!fT59!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa96fa498-4be2-4801-8c56-558d1feef9e5_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/nist-finalizes-post-quantum-cryptography"
-    },
-    {
-      date:  "29 nov 2026",
-      title: "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-      desc:  "Indian cybersecurity startup Matters.AI has raised $12 million (₹115 crore) in a pre-Series A round—reportedly India’s largest in the sector—bringing its total funding to $18.25 million (₹175 crore), to address a…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!hfj2!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F447ca41b-a7c9-4419-92e6-a16f38a0b2c9_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/mattersai-lands-indias-largest-cybersecurity"
     }
   ],
   /* CYBERTUTOR:END */
