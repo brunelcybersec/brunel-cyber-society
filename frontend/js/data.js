@@ -211,6 +211,24 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "10 dec 2026",
+      title: "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      desc:  "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
+      tag:   "vuln",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!jph8!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F887181e9-3322-4922-a13f-b9ab036753f3_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
+    },
+    {
+      date:  "09 dec 2026",
+      title: "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      desc:  "Researchers from Cyera demonstrated an exploit chain in Claude Cowork that could allow attackers to escape its isolated Linux sandbox and execute arbitrary commands on a user's host machine. By exploiting the Linux…",
+      tag:   "vuln",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!yQ8O!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69207289-8c8e-411b-8266-4c94abd5020b_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
+    },
+    {
       date:  "08 dec 2026",
       title: "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
       desc:  "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
@@ -272,24 +290,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!zurY!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2e067b2-a36c-4adb-830d-c94853eae8ca_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/artexpot-looks-to-turn-tables-on"
-    },
-    {
-      date:  "01 dec 2026",
-      title: "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      desc:  "Researchers have uncovered “Godfather Tech,” a commercial Android fraud toolkit that can remotely take over infected phones, display fake login screens impersonating 182 banks and 38 cryptocurrency or payment…",
-      tag:   "phishing",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!Rylb!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcadc2648-0884-474b-acdb-981b5afb2fb6_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/android-fraud-toolkit-puts-182-banks"
-    },
-    {
-      date:  "30 nov 2026",
-      title: "NIST Finalizes Post-Quantum Cryptography Guidance, GAO Offers a Reality Check",
-      desc:  "Nation-state attackers may steal encrypted medical records, government communications, and trade secrets today with the expectation of decrypting them later once sufficiently powerful quantum computers can break…",
-      tag:   "crypto",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!fT59!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa96fa498-4be2-4801-8c56-558d1feef9e5_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/nist-finalizes-post-quantum-cryptography"
     }
   ],
   /* CYBERTUTOR:END */
