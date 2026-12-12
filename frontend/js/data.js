@@ -211,6 +211,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "11 dec 2026",
+      title: "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      desc:  "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
+      tag:   "vuln",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!Xmxk!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ead734a-7fc0-4f7d-bb3d-f09330ae8578_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
+    },
+    {
       date:  "10 dec 2026",
       title: "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
       desc:  "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
@@ -281,15 +290,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!p2ZI!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F988e2ddd-dfd9-47c8-9c82-f83977df5068_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/fast-but-noisy-cyberstrikeai-assisted"
-    },
-    {
-      date:  "02 dec 2026",
-      title: "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      desc:  "Researchers at NebuSec have released ArtexPot , an open-source honeypot system designed to counter Artex, an AI-powered penetration-testing tool that attackers have abused to automate brute-force attacks, database…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!zurY!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2e067b2-a36c-4adb-830d-c94853eae8ca_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/artexpot-looks-to-turn-tables-on"
     }
   ],
   /* CYBERTUTOR:END */
