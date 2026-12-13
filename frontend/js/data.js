@@ -220,6 +220,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "13 dec 2026",
+      title: "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      desc:  "Researchers at Tracebit demonstrated how offensive AI agents can be distracted from hacking vulnerable AWS environments by introducing classic video games such as Tetris, Pong, and Frogger, offering fake access keys…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!N5F3!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F156199b3-ed46-4b7f-a970-bd729aba0889_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/researchers-trick-offensive-ai-agents"
+    },
+    {
       date:  "12 dec 2026",
       title: "GitHub Tightens Security For Development Workflows, But Threats Persist",
       desc:  "GitHub has strengthened the security of GitHub Actions by restricting the risky pull_request_target trigger by default in affected public repositories, helping prevent software supply chain attacks that exploit…",
@@ -231,74 +240,65 @@ window.SITE_DATA = {
     {
       date:  "11 dec 2026",
       title: "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      desc: "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
-      tag: "vuln",
-      tone: "warm",
+      desc:  "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
+      tag:   "vuln",
+      tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!Xmxk!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ead734a-7fc0-4f7d-bb3d-f09330ae8578_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
+      link:  "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
     },
     {
-      date: "10 dec 2026",
+      date:  "10 dec 2026",
       title: "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      desc: "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
-      tag: "vuln",
-      tone: "warm",
+      desc:  "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
+      tag:   "vuln",
+      tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!jph8!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F887181e9-3322-4922-a13f-b9ab036753f3_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
+      link:  "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
     },
     {
-      date: "09 dec 2026",
+      date:  "09 dec 2026",
       title: "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      desc: "Researchers from Cyera demonstrated an exploit chain in Claude Cowork that could allow attackers to escape its isolated Linux sandbox and execute arbitrary commands on a user's host machine. By exploiting the Linux…",
-      tag: "vuln",
-      tone: "warm",
+      desc:  "Researchers from Cyera demonstrated an exploit chain in Claude Cowork that could allow attackers to escape its isolated Linux sandbox and execute arbitrary commands on a user's host machine. By exploiting the Linux…",
+      tag:   "vuln",
+      tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!yQ8O!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69207289-8c8e-411b-8266-4c94abd5020b_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
+      link:  "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
     },
     {
-      date: "08 dec 2026",
+      date:  "08 dec 2026",
       title: "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      desc: "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
-      tag: "vuln",
-      tone: "warm",
+      desc:  "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
+      tag:   "vuln",
+      tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!A-id!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46634c95-9726-4202-9b15-970e106a2422_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
+      link:  "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
     },
     {
-      date: "07 dec 2026",
+      date:  "07 dec 2026",
       title: "AWS Announces New Continuum Capabilities to Boost AI Security",
-      desc: "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
-      tag: "ai",
-      tone: "cool",
+      desc:  "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
+      tag:   "ai",
+      tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!AzuC!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdff2c852-4122-42f1-8e14-56e43f599095_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
+      link:  "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
     },
     {
-      date: "06 dec 2026",
+      date:  "06 dec 2026",
       title: "November's Outages Are a Resilience Wake-up Call",
-      desc: "November’s major outages were not cyberattacks but a series of operational failures caused by authorized upgrades, patches, and configuration changes interacting with aging infrastructure and hidden dependencies,…",
-      tag: "news",
-      tone: "",
+      desc:  "November’s major outages were not cyberattacks but a series of operational failures caused by authorized upgrades, patches, and configuration changes interacting with aging infrastructure and hidden dependencies,…",
+      tag:   "news",
+      tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!2anL!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1ea5129-ef18-49d1-8a13-302f285136fc_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
+      link:  "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
     },
     {
-      date: "05 dec 2026",
+      date:  "05 dec 2026",
       title: "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      desc: "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
-      tag: "ai",
-      tone: "cool",
+      desc:  "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
+      tag:   "ai",
+      tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!_T68!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7dfbdc3-584b-4ee7-8603-e2df053e1551_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/pressure-mounts-for-pqc-migration"
-    },
-    {
-      date: "04 dec 2026",
-      title: "UK to Ban Ransom Payments & Mandate Incident Reporting",
-      desc: "The UK government is introducing a first-of-its-kind ban on ransomware payments by public sector bodies and critical national infrastructure providers, alongside mandatory reporting rules for medium and large…",
-      tag: "news",
-      tone: "",
-      image: "https://substackcdn.com/image/fetch/$s_!wN8T!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89821371-a965-42e0-ab71-d2f4e3cddd39_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/uk-to-ban-ransom-payments-and-mandate"
+      link:  "https://mohammedzuoriki.substack.com/p/pressure-mounts-for-pqc-migration"
     }
   ],
   /* CYBERTUTOR:END */
