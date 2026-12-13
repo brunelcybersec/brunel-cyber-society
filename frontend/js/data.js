@@ -220,7 +220,16 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
-      date: "11 dec 2026",
+      date:  "12 dec 2026",
+      title: "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      desc:  "GitHub has strengthened the security of GitHub Actions by restricting the risky pull_request_target trigger by default in affected public repositories, helping prevent software supply chain attacks that exploit…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!ZeZf!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9428e1cd-1fa4-4dd3-bdf4-5438aff4cdee_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/github-tightens-security-for-development"
+    },
+    {
+      date:  "11 dec 2026",
       title: "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
       desc: "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
       tag: "vuln",
@@ -289,16 +298,7 @@ window.SITE_DATA = {
       tag: "news",
       tone: "",
       image: "https://substackcdn.com/image/fetch/$s_!wN8T!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89821371-a965-42e0-ab71-d2f4e3cddd39_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/uk-to-ban-ransom-payments-and-mandate"
-    },
-    {
-      date: "03 dec 2026",
-      title: "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      desc: "Microsoft has linked an intrusion at an unnamed internet service provider to the AI-powered offensive-security framework CyberStrikeAI, finding that the attacker exploited a custom PHP application, rapidly inspected…",
-      tag: "news",
-      tone: "",
-      image: "https://substackcdn.com/image/fetch/$s_!p2ZI!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F988e2ddd-dfd9-47c8-9c82-f83977df5068_1672x941.png",
-      link: "https://mohammedzuoriki.substack.com/p/fast-but-noisy-cyberstrikeai-assisted"
+      link:  "https://mohammedzuoriki.substack.com/p/uk-to-ban-ransom-payments-and-mandate"
     }
   ],
   /* CYBERTUTOR:END */
