@@ -223,7 +223,7 @@
      every page on their own. Set PHISHING_ALERT_ON to false to stop it
      early. The link check further down is not affected. */
   const PHISHING_ALERT_ON = true;
-  const PHISHING_ALERT_UNTIL = new Date(2026, 10, 1);   /* 1 Nov 2026, 00:00 (months count from 0) */
+  const PHISHING_ALERT_UNTIL = new Date(2027, 0, 31);   /* 1 Nov 2026, 00:00 (months count from 0) */
   /* compared against the visitor's own clock and time zone, so the exact
      switch-off moment differs slightly from one visitor to another */
   const PHISHING_ALERT = PHISHING_ALERT_ON && new Date() < PHISHING_ALERT_UNTIL;
@@ -290,17 +290,17 @@
        <form method="dialog"> buttons close the dialog without any JS. */
     pop.innerHTML =
       '<div class="ph-pop-top">' +
-      '<p class="ph-live"><span class="ph-dot" aria-hidden="true"></span>PHISHING ALERT <span class="date">· 23 Oct 2026</span></p>' +
+      '<p class="ph-live"><span class="ph-dot" aria-hidden="true"></span>PHISHING ALERT <span class="date">· 12 Dec 2026</span></p>' +
       '<form method="dialog"><button class="ph-x" aria-label="Close alert">' + X_ICON + '</button></form>' +
       '</div>' +
       '<div class="ph-pop-body">' +
-      '<h2 id="ph-pop-title">Phishing emails are targeting Brunel students</h2>' +
-      '<p class="ph-lede">Brunel IT Security has warned about emails posing as training, career or "opportunity" offers that push you to click, register or reply fast.</p>' +
+      '<h2 id="ph-pop-title">Fake tuition fee invoices are targeting Brunel students</h2>' +
+      '<p class="ph-lede">Students are getting an email from an outside address with a PDF "invoice" asking for £1,250 by bank transfer. It is not from Brunel.</p>' +
       '<ol class="ph-steps">' +
-      '<li><span><strong>Don\'t click or share details</strong> unless you\'re sure it\'s genuine.</span></li>' +
-      '<li><span><strong>Don\'t trust the logo.</strong> Brunel branding is easy to fake.</span></li>' +
-      '<li><span><strong>Report it</strong> with the Report Phishing button in Outlook.</span></li>' +
-      '<li><span><strong>Already clicked?</strong> Contact the Brunel IT Service Desk.</span></li>' +
+      '<li><span><strong>Don\'t pay or reply.</strong> Check any fee request with Brunel directly.</span></li>' +
+      '<li><span><strong>Check the address.</strong> The fake ends in -ac.live, not brunel.ac.uk.</span></li>' +
+      '<li><span><strong>Report it:</strong> forward to report@phishing.gov.uk.</span></li>' +
+      '<li><span><strong>Already paid?</strong> Call your bank now and report it at reportfraud.police.uk.</span></li>' +
       '</ol>' +
       '<form method="dialog" class="ph-actions">' +
       '<a class="btn solid ph-guide">How to spot phishing &rarr;</a>' +
@@ -394,15 +394,15 @@
   }
 
   /* banner: every page except stay-safe; the X hides it on this device for good */
-  if (PHISHING_ALERT && !onSafePage && storage(localStorage, 'phBannerClosed') !== '1') {
+  if (PHISHING_ALERT && !onSafePage && storage(localStorage, 'phBannerClosed2') !== '1') {
     const bar = document.createElement('div');
     bar.className = 'ph-banner';
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Phishing warning');
     bar.innerHTML =
       '<span class="ph-live"><span class="ph-dot" aria-hidden="true"></span>PHISHING ALERT</span>' +
-      '<p class="ph-b-text"><strong>Fake training and career emails are targeting Brunel students.</strong>' +
-      '<span class="ph-b-more"> Don\'t click or reply unless you\'re sure.</span></p>' +
+      '<p class="ph-b-text"><strong>Fake tuition fee invoices are targeting Brunel students.</strong>' +
+      '<span class="ph-b-more"> Don\'t pay or reply.</span></p>' +
       '<a class="ph-b-link">How to spot them &rarr;</a>' +
       '<button class="ph-x" type="button" aria-label="Dismiss phishing warning">' + X_ICON + '</button>';
     /* set via setAttribute, not string concatenation, so the href can never break out of the markup */
@@ -413,7 +413,7 @@
     bar.querySelector('.ph-x').addEventListener('click', function () {
       bar.remove();
       document.documentElement.classList.remove('has-ph-banner');
-      storage(localStorage, 'phBannerClosed', '1');
+      storage(localStorage, 'phBannerClosed2', '1');
     });
   }
 

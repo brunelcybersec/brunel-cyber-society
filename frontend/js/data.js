@@ -37,83 +37,83 @@ window.SITE_DATA = {
 
   events: [
     {
-      when:  "Tuesday 22nd September 2026",
+      when: "Tuesday 22nd September 2026",
       where: "11am - 5pm",
       title: "Brunel Freshers 2026",
-      desc:  "Completed — thank you to everyone who stopped by, met the committee and joined the society.",
-      tag:   "past event",
-      tone:  "",
-      date:  "2026-09-22"
+      desc: "Completed — thank you to everyone who stopped by, met the committee and joined the society.",
+      tag: "past event",
+      tone: "",
+      date: "2026-09-22"
     },
     {
-      when:  "28 Sep",
+      when: "28 Sep",
       where: "7:00pm",
       title: "Meet and Greet",
-      desc:  "Come say hi, meet the committee and other members, and hear what we have planned for the year.",
-      tag:   "social",
-      tone:  "",
-      date:  "2026-09-28",
+      desc: "Come say hi, meet the committee and other members, and hear what we have planned for the year.",
+      tag: "social",
+      tone: "",
+      date: "2026-09-28",
       preview: {
-        pill:  "social",
-        cap:   "FIRST SOCIAL OF THE YEAR",
+        pill: "social",
+        cap: "FIRST SOCIAL OF THE YEAR",
         title: "Meet and Greet",
-        desc:  "An informal evening to meet the committee and fellow members, hear what's planned for the year, and settle in before the workshops kick off. Snacks, introductions and zero pressure.",
-        img:   "/assets/events/meet-and-greet.jpg"
+        desc: "An informal evening to meet the committee and fellow members, hear what's planned for the year, and settle in before the workshops kick off. Snacks, introductions and zero pressure.",
+        img: "/assets/events/meet-and-greet.jpg"
       }
     },
     {
-      when:  "28 Oct",
+      when: "28 Oct",
       where: "1:00pm - 5:00pm",
       title: "HackerRank Collaboration Hackathon",
-      desc:  "HackerRank is teaming up with Brunel Cyber Security Society and Brunel Blockchain Society to run a collaborative hackathon. More details to follow.",
-      tag:   "hackathon",
-      tone:  "warm",
-      date:  "2026-10-28"
+      desc: "HackerRank is teaming up with Brunel Cyber Security Society and Brunel Blockchain Society to run a collaborative hackathon. More details to follow.",
+      tag: "hackathon",
+      tone: "warm",
+      date: "2026-10-28"
     },
     {
-      when:  "Wed 9 Dec",
+      when: "Wed 9 Dec",
       where: "10:00am - 6:00pm",
       title: "Winter Agentic Hackathon 2026",
-      desc:  "Our Global Challenge Hackathon: spend one day building an application with your favourite AI tools. Teams of 4-5 (come solo and we'll match you), free food and drinks, and certificates for the winners. Only 50 places, one ticket per person.",
-      tag:   "hackathon",
-      tone:  "warm",
-      date:  "2026-12-09",
+      desc: "Our Global Challenge Hackathon: spend one day building an application with your favourite AI tools. Teams of 4-5 (come solo and we'll match you), free food and drinks, and certificates for the winners. Only 50 places, one ticket per person.",
+      tag: "hackathon",
+      tone: "warm",
+      date: "2026-12-09",
       start: "10:00",
-      end:   "18:00",
+      end: "18:00",
       location: "Michael Sterling 357, Brunel University London",
       preview: {
-        pill:  "hackathon",
-        cap:   "GLOBAL CHALLENGE HACKATHON",
+        pill: "hackathon",
+        cap: "GLOBAL CHALLENGE HACKATHON",
         title: "Winter Agentic Hackathon 2026",
-        desc:  "Build with AI agents in one full day at Michael Sterling 357. Teams of 4-5, 5-minute pitches, free food and drinks, and certificates for the winners. Free entry, only 50 places, so book your ticket on Eventbrite.",
-        img:   "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
-        link:  "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
+        desc: "Build with AI agents in one full day at Michael Sterling 357. Teams of 4-5, 5-minute pitches, free food and drinks, and certificates for the winners. Free entry, only 50 places, so book your ticket on Eventbrite.",
+        img: "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
+        link: "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
       }
     }
   ],
 
-    /* ----------------------------------------------------------
-     EVENT POP-UP  (homepage)
-     ----------------------------------------------------------
-     A pop-up that advertises one upcoming event. It shows once per
-     visit on the homepage, after the boot screen, and stops by itself
-     after the end of the 'until' date ("YYYY-MM-DD").
-     - To turn it off early: set show: false
-     - For a new event: change the text, the image and the until date
-     - link: where the main button goes (an https:// link or a /page)
-     - imgAlt: a short description of the image for screen readers
-     ---------------------------------------------------------- */
+  /* ----------------------------------------------------------
+   EVENT POP-UP  (homepage)
+   ----------------------------------------------------------
+   A pop-up that advertises one upcoming event. It shows once per
+   visit on the homepage, after the boot screen, and stops by itself
+   after the end of the 'until' date ("YYYY-MM-DD").
+   - To turn it off early: set show: false
+   - For a new event: change the text, the image and the until date
+   - link: where the main button goes (an https:// link or a /page)
+   - imgAlt: a short description of the image for screen readers
+   ---------------------------------------------------------- */
   popup: {
-    show:   true,
-    until:  "2026-12-09",
-    label:  "GLOBAL CHALLENGE HACKATHON",
-    title:  "Winter Agentic Hackathon 2026",
-    when:   "Wed 9 Dec · 10am - 6pm · Michael Sterling 357",
-    text:   "Spend one day building an application with your favourite AI tools. Teams of 4-5 (come solo and we'll match you), free food and drinks, and certificates for the winners. Only 50 places, one ticket per person.",
-    img:    "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
+    show: true,
+    until: "2026-12-09",
+    label: "GLOBAL CHALLENGE HACKATHON",
+    title: "Winter Agentic Hackathon 2026",
+    when: "Wed 9 Dec · 10am - 6pm · Michael Sterling 357",
+    text: "Spend one day building an application with your favourite AI tools. Teams of 4-5 (come solo and we'll match you), free food and drinks, and certificates for the winners. Only 50 places, one ticket per person.",
+    img: "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
     imgAlt: "Winter Agentic Hackathon 2026 poster: build with AI agents, only 50 places",
     button: "Book your free ticket",
-    link:   "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
+    link: "https://www.eventbrite.com/e/winter-agentic-hackathon-2026-tickets-2005553118365?aff=oddtdtcreator"
   },
 
   /* ----------------------------------------------------------
@@ -154,14 +154,14 @@ window.SITE_DATA = {
     ctftimeTeamId: "",
     results: [
       {
-        event:  "Operation Cymbal: Cold Room 2026",
-        dates:  "29 Oct - 1 Nov 2026",
+        event: "Operation Cymbal: Cold Room 2026",
+        dates: "29 Oct - 1 Nov 2026",
         organiser: "Google Cloud Security · Hack The Box",
-        team:   "BrunelCS",
-        rank:   "321st",
-        field:  "of 1,716 teams",
-        score:  "18/18 challenges · 2,075 pts",
-        link:   "#cymbal"
+        team: "BrunelCS",
+        rank: "321st",
+        field: "of 1,716 teams",
+        score: "18/18 challenges · 2,075 pts",
+        link: "#cymbal"
       }
     ],
     members: [
@@ -184,13 +184,22 @@ window.SITE_DATA = {
      ---------------------------------------------------------- */
   ownPosts: [
     {
-      date:  "25 oct 2026",
+      date: "12 dec 2026",
+      title: "Scam alert: fake tuition fee invoices are hitting Brunel inboxes",
+      desc: "An email from an outside address, with a PDF invoice for £1,250 and a bank transfer request. Here are the six red flags and what to do if you've seen or paid it.",
+      tag: "phishing",
+      tone: "warm",
+      image: "/assets/alerts/tuition-scam-alert.webp",
+      link: "/pages/security-basics.html#phishing"
+    },
+    {
+      date: "25 oct 2026",
       title: "A phishing campaign is targeting Brunel students right now",
-      desc:  "Brunel's IT Security team has flagged emails disguised as training, career and opportunity offers that push you to click, register or respond fast. Here's how to spot them and what to do if one lands in your inbox.",
-      tag:   "phishing",
-      tone:  "cool",
+      desc: "Brunel's IT Security team has flagged emails disguised as training, career and opportunity offers that push you to click, register or respond fast. Here's how to spot them and what to do if one lands in your inbox.",
+      tag: "phishing",
+      tone: "cool",
       image: "",
-      link:  "/pages/security-basics.html#phishing"
+      link: "/pages/security-basics.html#phishing"
     }
   ],
 
@@ -222,72 +231,72 @@ window.SITE_DATA = {
     {
       date:  "11 dec 2026",
       title: "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      desc:  "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
-      tag:   "vuln",
-      tone:  "warm",
+      desc: "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
+      tag: "vuln",
+      tone: "warm",
       image: "https://substackcdn.com/image/fetch/$s_!Xmxk!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ead734a-7fc0-4f7d-bb3d-f09330ae8578_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
+      link: "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
     },
     {
-      date:  "10 dec 2026",
+      date: "10 dec 2026",
       title: "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      desc:  "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
-      tag:   "vuln",
-      tone:  "warm",
+      desc: "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
+      tag: "vuln",
+      tone: "warm",
       image: "https://substackcdn.com/image/fetch/$s_!jph8!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F887181e9-3322-4922-a13f-b9ab036753f3_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
+      link: "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
     },
     {
-      date:  "09 dec 2026",
+      date: "09 dec 2026",
       title: "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      desc:  "Researchers from Cyera demonstrated an exploit chain in Claude Cowork that could allow attackers to escape its isolated Linux sandbox and execute arbitrary commands on a user's host machine. By exploiting the Linux…",
-      tag:   "vuln",
-      tone:  "warm",
+      desc: "Researchers from Cyera demonstrated an exploit chain in Claude Cowork that could allow attackers to escape its isolated Linux sandbox and execute arbitrary commands on a user's host machine. By exploiting the Linux…",
+      tag: "vuln",
+      tone: "warm",
       image: "https://substackcdn.com/image/fetch/$s_!yQ8O!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69207289-8c8e-411b-8266-4c94abd5020b_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
+      link: "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
     },
     {
-      date:  "08 dec 2026",
+      date: "08 dec 2026",
       title: "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      desc:  "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
-      tag:   "vuln",
-      tone:  "warm",
+      desc: "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
+      tag: "vuln",
+      tone: "warm",
       image: "https://substackcdn.com/image/fetch/$s_!A-id!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46634c95-9726-4202-9b15-970e106a2422_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
+      link: "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
     },
     {
-      date:  "07 dec 2026",
+      date: "07 dec 2026",
       title: "AWS Announces New Continuum Capabilities to Boost AI Security",
-      desc:  "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
-      tag:   "ai",
-      tone:  "cool",
+      desc: "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
+      tag: "ai",
+      tone: "cool",
       image: "https://substackcdn.com/image/fetch/$s_!AzuC!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdff2c852-4122-42f1-8e14-56e43f599095_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
+      link: "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
     },
     {
-      date:  "06 dec 2026",
+      date: "06 dec 2026",
       title: "November's Outages Are a Resilience Wake-up Call",
-      desc:  "November’s major outages were not cyberattacks but a series of operational failures caused by authorized upgrades, patches, and configuration changes interacting with aging infrastructure and hidden dependencies,…",
-      tag:   "news",
-      tone:  "",
+      desc: "November’s major outages were not cyberattacks but a series of operational failures caused by authorized upgrades, patches, and configuration changes interacting with aging infrastructure and hidden dependencies,…",
+      tag: "news",
+      tone: "",
       image: "https://substackcdn.com/image/fetch/$s_!2anL!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1ea5129-ef18-49d1-8a13-302f285136fc_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
+      link: "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
     },
     {
-      date:  "05 dec 2026",
+      date: "05 dec 2026",
       title: "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      desc:  "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
-      tag:   "ai",
-      tone:  "cool",
+      desc: "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
+      tag: "ai",
+      tone: "cool",
       image: "https://substackcdn.com/image/fetch/$s_!_T68!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7dfbdc3-584b-4ee7-8603-e2df053e1551_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/pressure-mounts-for-pqc-migration"
+      link: "https://mohammedzuoriki.substack.com/p/pressure-mounts-for-pqc-migration"
     },
     {
-      date:  "04 dec 2026",
+      date: "04 dec 2026",
       title: "UK to Ban Ransom Payments & Mandate Incident Reporting",
-      desc:  "The UK government is introducing a first-of-its-kind ban on ransomware payments by public sector bodies and critical national infrastructure providers, alongside mandatory reporting rules for medium and large…",
-      tag:   "news",
-      tone:  "",
+      desc: "The UK government is introducing a first-of-its-kind ban on ransomware payments by public sector bodies and critical national infrastructure providers, alongside mandatory reporting rules for medium and large…",
+      tag: "news",
+      tone: "",
       image: "https://substackcdn.com/image/fetch/$s_!wN8T!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89821371-a965-42e0-ab71-d2f4e3cddd39_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/uk-to-ban-ransom-payments-and-mandate"
     }
@@ -299,22 +308,22 @@ window.SITE_DATA = {
      recommend. Add/remove with the same { } pattern; comma after each but
      the last. */
   reads: [
-    { name: "The Hacker News",            url: "https://thehackernews.com/",                       note: "Daily security news" },
-    { name: "Krebs on Security",          url: "https://krebsonsecurity.com/",                     note: "Investigative writeups" },
-    { name: "PortSwigger Academy",        url: "https://portswigger.net/web-security",             note: "Free hands-on web labs" },
-    { name: "CTFtime",                    url: "https://ctftime.org/",                             note: "Upcoming CTFs & rankings" }
+    { name: "The Hacker News", url: "https://thehackernews.com/", note: "Daily security news" },
+    { name: "Krebs on Security", url: "https://krebsonsecurity.com/", note: "Investigative writeups" },
+    { name: "PortSwigger Academy", url: "https://portswigger.net/web-security", note: "Free hands-on web labs" },
+    { name: "CTFtime", url: "https://ctftime.org/", note: "Upcoming CTFs & rankings" }
   ],
 
   /* "Learn with" platforms on the resources page. Edit freely.
      level is just a label: use "beginner", "intermediate", "advanced"
      or "reference" (or anything short). Comma after each but the last. */
   learn: [
-    { name: "OverTheWire",  url: "https://overthewire.org/wargames/", level: "beginner",    note: "Wargames played over SSH, starting from absolute zero. Bandit is where we tell every beginner to start." },
-    { name: "picoCTF",      url: "https://picoctf.org/",              level: "beginner",    note: "Carnegie Mellon's permanent beginner CTF. Gentle difficulty curve, great for your first hundred flags." },
-    { name: "TryHackMe",    url: "https://tryhackme.com/",            level: "beginner",    note: "Guided rooms with built-in virtual machines. The free tier covers more than enough for the first year." },
-    { name: "Hack The Box", url: "https://www.hackthebox.com/",       level: "intermediate", note: "Less hand-holding, more realism. Where to go once TryHackMe starts feeling comfortable." },
-    { name: "CTFtime",      url: "https://ctftime.org/",              level: "all levels",  note: "The calendar of every CTF competition worldwide, and where our team's ranking lives." },
-    { name: "OWASP",        url: "https://owasp.org/",                level: "reference",   note: "The reference for web security. The Top 10 list and Juice Shop project come up in half our workshops." }
+    { name: "OverTheWire", url: "https://overthewire.org/wargames/", level: "beginner", note: "Wargames played over SSH, starting from absolute zero. Bandit is where we tell every beginner to start." },
+    { name: "picoCTF", url: "https://picoctf.org/", level: "beginner", note: "Carnegie Mellon's permanent beginner CTF. Gentle difficulty curve, great for your first hundred flags." },
+    { name: "TryHackMe", url: "https://tryhackme.com/", level: "beginner", note: "Guided rooms with built-in virtual machines. The free tier covers more than enough for the first year." },
+    { name: "Hack The Box", url: "https://www.hackthebox.com/", level: "intermediate", note: "Less hand-holding, more realism. Where to go once TryHackMe starts feeling comfortable." },
+    { name: "CTFtime", url: "https://ctftime.org/", level: "all levels", note: "The calendar of every CTF competition worldwide, and where our team's ranking lives." },
+    { name: "OWASP", url: "https://owasp.org/", level: "reference", note: "The reference for web security. The Top 10 list and Juice Shop project come up in half our workshops." }
   ],
 
   /* ----------------------------------------------------------
