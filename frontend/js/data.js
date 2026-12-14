@@ -154,6 +154,16 @@ window.SITE_DATA = {
     ctftimeTeamId: "",
     results: [
       {
+        event: "Hack the Heck",
+        dates: "11 Dec 2026",
+        organiser: "CodeWall · sponsored by AWS",
+        team: "BrunelCS",
+        rank: "4th",
+        field: "of 25 teams",
+        score: "4 black box CTFs",
+        link: "https://luma.com/woinor1c"
+      },
+      {
         event: "Operation Cymbal: Cold Room 2026",
         dates: "29 Oct - 1 Nov 2026",
         organiser: "Google Cloud Security · Hack The Box",

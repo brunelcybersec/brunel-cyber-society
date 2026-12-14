@@ -712,6 +712,9 @@ h2 {
 /* must outrank the line above (and .more-cta-text p) to keep the small mono meta style */
 .ctf-teaser .more-cta-text .ach-meta { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
 
+.ctf-teaser .ctf-result p:last-child { margin-bottom: 0; }
+.ctf-teaser .ctf-result + .ctf-result { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+
 .ctf-band { background: var(--surface); }
 .ctf-band-inner {
   max-width: 1080px;
@@ -2675,3 +2678,13 @@ footer .contrib a:hover, footer .contrib a:focus-visible { background: var(--tex
   .partner-group { flex-wrap: wrap; justify-content: center; }
   .partner-group[aria-hidden="true"] { display: none; }
 }
+
+/* hall of fame results table: readable on top of the animated background lines */
+.hof-scroll { background: var(--surface); }
+.hof-table th, .hof-table td { padding: 16px 18px; vertical-align: top; }
+.hof-table thead th { background: var(--bg); border-bottom: 1px solid var(--line); }
+.hof-table td:first-child { min-width: 240px; }
+.hof-table td:first-child a { font-weight: 500; color: var(--text); }
+.hof-table .hof-sub { display: inline-block; margin-top: 6px; line-height: 1.5; color: var(--text-2); }
+.hof-table tbody tr:hover td { background: rgba(var(--ink-rgb), 0.04); }
+.hof-table td.num:last-child { white-space: normal; min-width: 150px; }
