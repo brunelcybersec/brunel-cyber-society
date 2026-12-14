@@ -175,8 +175,24 @@ window.SITE_DATA = {
       }
     ],
     members: [
-      /* example (keep the slashes to leave it switched off):
-      { name: "Alex Javadi", note: "Operation Cymbal 2026: earned the team's Hack The Box certificate" }, */
+      {
+        name: "Mohammed",
+        role: "Hack the Heck 2026",
+        note: "Represented BCSS at Hack the Heck, helping the team place 4th out of 25.",
+        photo: "/assets/committee/mohammed.jpg"
+      },
+      {
+        name: "Faisal",
+        role: "Hack the Heck 2026",
+        note: "Represented BCSS at Hack the Heck, helping the team place 4th out of 25.",
+        photo: "/assets/committee/foysal.jpeg"
+      },
+      {
+        name: "Alex",
+        role: "Operation Cymbal 2026",
+        note: "Represented BCSS at Operation Cymbal 2026 & earned the team's Hack The Box certificate.",
+        photo: "/assets/committee/alex.png"
+      }
     ]
   },
 
