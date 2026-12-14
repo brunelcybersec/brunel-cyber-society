@@ -2688,3 +2688,35 @@ footer .contrib a:hover, footer .contrib a:focus-visible { background: var(--tex
 .hof-table .hof-sub { display: inline-block; margin-top: 6px; line-height: 1.5; color: var(--text-2); }
 .hof-table tbody tr:hover td { background: rgba(var(--ink-rgb), 0.04); }
 .hof-table td.num:last-child { white-space: normal; min-width: 150px; }
+
+/* member spotlight cards (hall of fame) */
+#hof-members { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 44px 20px; padding-top: 30px; }
+.spot-card {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 26px 28px 24px;
+  transition: border-color .25s ease, transform .3s cubic-bezier(.2,.7,.2,1);
+}
+.spot-card:hover { border-color: var(--cool); transform: translateY(-3px); }
+.spot-photo {
+  position: absolute;
+  top: -26px;
+  right: 24px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 2px var(--cool);
+  background: var(--surface);
+}
+.spot-initials { display: flex; align-items: center; justify-content: center; font: 600 30px 'Space Grotesk', sans-serif; color: var(--cool); }
+.spot-role { margin: 0 0 10px; padding-right: 96px; font-size: 12px; color: var(--cool); letter-spacing: .04em; }
+.spot-name { margin: 0 0 12px; font: 600 28px/1.1 'Space Grotesk', sans-serif; color: var(--text); letter-spacing: -.01em; }
+.spot-first { display: block; margin-bottom: 4px; font: 500 13px 'JetBrains Mono', monospace; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.spot-note { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2); }
+.spot-link { display: inline-block; margin-top: 16px; font-size: 12.5px; color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .spot-card { transition: none; } .spot-card:hover { transform: none; } }
+
