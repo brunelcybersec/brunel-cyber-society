@@ -178,7 +178,7 @@ window.SITE_DATA = {
       {
         name: "Mohammed",
         role: "Hack the Heck 2026",
-        note: "Represented BCSS at Hack the Heck, helping the team place 4th out of 25.",
+        note: "Took on black-box challenges at Hack the Heck as part of the team that placed 4th out of 25.",
         photo: "/assets/committee/mohammed.jpg"
       },
       {
