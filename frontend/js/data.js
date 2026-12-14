@@ -160,7 +160,7 @@ window.SITE_DATA = {
         team: "BrunelCS",
         rank: "4th",
         field: "of 25 teams",
-        score: "-",
+        score: "4 black box CTFs",
         link: "https://luma.com/woinor1c"
       },
       {

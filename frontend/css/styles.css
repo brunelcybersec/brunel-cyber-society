@@ -2679,6 +2679,9 @@ footer .contrib a:hover, footer .contrib a:focus-visible { background: var(--tex
   .partner-group[aria-hidden="true"] { display: none; }
 }
 
+.ctf-teaser .ctf-result p:last-child { margin-bottom: 0; }
+.ctf-teaser .ctf-result + .ctf-result { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+
 /* hall of fame results table: readable on top of the animated background lines */
 .hof-scroll { background: var(--surface); }
 .hof-table th, .hof-table td { padding: 16px 18px; vertical-align: top; }
