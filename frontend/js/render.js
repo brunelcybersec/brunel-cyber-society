@@ -415,7 +415,18 @@
     );
   });
   renderList('hof-members', hof.members, function (m) {
-    return '<div class="hof-card"><h3>' + esc(m.name) + '</h3><p>' + esc(m.note) + '</p></div>';
+    const parts = String(m.name || '').trim().split(/\s+/);
+    const first = parts.length > 1 ? parts[0] : '';
+    const last = parts.length > 1 ? parts.slice(1).join(' ') : parts[0] || '';
+    const photo = m.photo
+      ? '<img class="spot-photo" src="' + attrUrl(m.photo) + '" alt="Photo of ' + esc(m.name) + '" width="96" height="96" loading="lazy" decoding="async">'
+      : '<span class="spot-photo spot-initials" aria-hidden="true">' + esc(String(m.name || '?').trim().charAt(0).toUpperCase()) + '</span>';
+    return '<article class="spot-card">' + photo +
+      (m.role ? '<p class="spot-role mono">// ' + esc(m.role) + '</p>' : '') +
+      '<h3 class="spot-name">' + (first ? '<span class="spot-first">' + esc(first) + '</span>' : '') + esc(last) + '</h3>' +
+      '<p class="spot-note">' + esc(m.note) + '</p>' +
+      (m.link ? '<a class="spot-link mono" href="' + attrUrl(m.link) + '" target="_blank" rel="noopener">' + esc(m.linkLabel || 'Profile') + ' &#8599;<span class="sr-only"> (opens in a new tab)</span></a>' : '') +
+      '</article>';
   });
   /* the empty-state notes stay visible only while their list is empty */
   [['hof-members', 'hof-members-empty']].forEach(function (pair) {
