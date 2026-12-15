@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "14 dec 2026",
+      title: "International Police Take Down Chaos Ransomware, Arrest 4",
+      desc:  "International law enforcement agencies have dismantled parts of the Chaos ransomware group , arresting four suspected members in Ukraine and seizing the group's infrastructure in Germany. Authorities estimate that…",
+      tag:   "malware",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!Me--!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3700ef96-35bd-4eee-89e2-45455a7e0b86_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/international-police-take-down-chaos"
+    },
+    {
       date:  "13 dec 2026",
       title: "Researchers Trick Offensive AI Agents Into Playing Video Games",
       desc:  "Researchers at Tracebit demonstrated how offensive AI agents can be distracted from hacking vulnerable AWS environments by introducing classic video games such as Tetris, Pong, and Frogger, offering fake access keys…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!2anL!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1ea5129-ef18-49d1-8a13-302f285136fc_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
-    },
-    {
-      date:  "05 dec 2026",
-      title: "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      desc:  "US cybersecurity agencies, alongside major technology and AI companies including OpenAI, Google, Microsoft, and Amazon, have urged organisations to accelerate the adoption of Post-Quantum Cryptography (PQC) following…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!_T68!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7dfbdc3-584b-4ee7-8603-e2df053e1551_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/pressure-mounts-for-pqc-migration"
     }
   ],
   /* CYBERTUTOR:END */
