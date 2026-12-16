@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "16 dec 2026",
+      title: "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      desc:  "Amnesty International has accused cybersecurity firm Kryptos Logic, previously praised for helping stop the 2017 WannaCry ransomware outbreak, of supplying zero-day exploits to Intellexa, the maker of Predator…",
+      tag:   "malware",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!zeZW!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffd8604b-c10f-418e-87b0-b94051441576_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/kryptos-logics-ties-to-intellexa"
+    },
+    {
       date:  "15 dec 2026",
       title: "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
       desc:  "A threat actor exploited the critical Microsoft NemesIIS vulnerability (CVE-2026-142748) to compromise web servers across dozens of US government organizations, installing 150 hidden, password-protected web shells on…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!A-id!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46634c95-9726-4202-9b15-970e106a2422_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
-    },
-    {
-      date:  "07 dec 2026",
-      title: "AWS Announces New Continuum Capabilities to Boost AI Security",
-      desc:  "Amazon Web Services (AWS) has announced new AI security capabilities for its Continuum platform at re:Invent, designed to detect cyber threats, vulnerabilities, malicious AI agents, and software supply-chain attacks…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!AzuC!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdff2c852-4122-42f1-8e14-56e43f599095_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
     }
   ],
   /* CYBERTUTOR:END */
