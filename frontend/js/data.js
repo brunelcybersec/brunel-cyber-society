@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "15 dec 2026",
+      title: "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      desc:  "A threat actor exploited the critical Microsoft NemesIIS vulnerability (CVE-2026-142748) to compromise web servers across dozens of US government organizations, installing 150 hidden, password-protected web shells on…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!5mPW!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0744953-d814-4c4f-83e0-9178f46da1b5_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/us-government-agencies-hit-by-ai"
+    },
+    {
       date:  "14 dec 2026",
       title: "International Police Take Down Chaos Ransomware, Arrest 4",
       desc:  "International law enforcement agencies have dismantled parts of the Chaos ransomware group , arresting four suspected members in Ukraine and seizing the group's infrastructure in Germany. Authorities estimate that…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!AzuC!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdff2c852-4122-42f1-8e14-56e43f599095_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/aws-announces-new-continuum-capabilities"
-    },
-    {
-      date:  "06 dec 2026",
-      title: "November's Outages Are a Resilience Wake-up Call",
-      desc:  "November’s major outages were not cyberattacks but a series of operational failures caused by authorized upgrades, patches, and configuration changes interacting with aging infrastructure and hidden dependencies,…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!2anL!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1ea5129-ef18-49d1-8a13-302f285136fc_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/novembers-outages-are-a-resilience"
     }
   ],
   /* CYBERTUTOR:END */
