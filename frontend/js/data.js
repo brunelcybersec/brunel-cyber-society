@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "17 dec 2026",
+      title: "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      desc:  "The US National Institute of Standards and Technology (NIST) has released Privacy Framework 1.1 , updating its guidance to address growing privacy risks associated with AI, machine learning, and large language…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!hT8m!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2ae0a92-aff1-407b-810b-dcc0bf890e17_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/privacy-is-hard-nist-updates-framework"
+    },
+    {
       date:  "16 dec 2026",
       title: "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
       desc:  "Amnesty International has accused cybersecurity firm Kryptos Logic, previously praised for helping stop the 2017 WannaCry ransomware outbreak, of supplying zero-day exploits to Intellexa, the maker of Predator…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!yQ8O!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69207289-8c8e-411b-8266-4c94abd5020b_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
-    },
-    {
-      date:  "08 dec 2026",
-      title: "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      desc:  "Threat actors are actively exploiting a critical Microsoft Exchange Server zero-day vulnerability (CVE-2026-145693), rated 9.3 on the CVSS scale, which allows unauthenticated attackers to hijack users’ Outlook Web…",
-      tag:   "vuln",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!A-id!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46634c95-9726-4202-9b15-970e106a2422_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/attackers-exploit-critical-microsoft"
     }
   ],
   /* CYBERTUTOR:END */
