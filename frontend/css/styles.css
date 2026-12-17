@@ -2720,3 +2720,38 @@ footer .contrib a:hover, footer .contrib a:focus-visible { background: var(--tex
 .spot-link { display: inline-block; margin-top: 16px; font-size: 12.5px; color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .spot-card { transition: none; } .spot-card:hover { transform: none; } }
 
+.identity-reveal { padding: 0 24px 64px; }
+.identity-card {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  padding: 48px 32px;
+}
+.identity-tag { margin: 0 0 28px; font-size: 12.5px; color: #6fa8ff; letter-spacing: .04em; }
+.identity-stage {
+  position: relative;
+  height: 170px;
+  margin: 0 auto 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.identity-old, .identity-new {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity .9s ease, filter .9s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+}
+.identity-old { font-size: 16px; line-height: 1.5; color: #e7e7ea; opacity: 1; filter: none; }
+.identity-new { width: 86%; max-width: 340px; height: auto; opacity: 0; filter: blur(6px); transform: translate(-50%, -50%) scale(.85); }
+.identity-stage.is-revealed .identity-old { opacity: 0; filter: blur(6px); transform: translate(-50%, -50%) scale(1.08); }
+.identity-stage.is-revealed .identity-new { opacity: 1; filter: none; transform: translate(-50%, -50%) scale(1); }
+.identity-card h2 { margin: 0 0 14px; font-size: 24px; }
+.identity-card p { margin: 0; color: var(--text-2); font-size: 15px; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) {
+  .identity-old, .identity-new { transition: none; }
+}
