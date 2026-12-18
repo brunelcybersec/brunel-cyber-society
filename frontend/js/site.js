@@ -531,3 +531,64 @@
     'color:#8E8B8F;font-family:monospace;'
   );
 })();
+
+/* identity-reveal: cross-fade the old wordmark into the new mark once the
+   panel scrolls into view, then keep looping between the two every few
+   seconds. No animation if the browser prefers reduced motion (it just
+   settles on the new mark and stays there). */
+(function () {
+  const stage = document.getElementById('identity-stage');
+  if (!stage) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reveal = () => stage.classList.add('is-revealed');
+  if (reduce) { reveal(); return; }
+  if (!('IntersectionObserver' in window)) { reveal(); return; }
+
+  const LOOP_MS = 4000; /* how long each state stays on screen before it swaps */
+  let loopTimer = null;
+  const startLoop = () => {
+    if (loopTimer) return;
+    loopTimer = setInterval(() => stage.classList.toggle('is-revealed'), LOOP_MS);
+  };
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => { reveal(); startLoop(); }, 400);
+        io.disconnect();
+      }
+    });
+  }, { threshold: 0.5 });
+  io.observe(stage);
+})();
+
+/* homepage stat: count up to a target once it's on screen (e.g. "100+" members).
+   Reads data-count-to / data-count-suffix from the element; skips the animation
+   (just shows the end value) if the browser prefers reduced motion. */
+(function () {
+  const el = document.getElementById('stat-members');
+  if (!el) return;
+  const target = parseInt(el.getAttribute('data-count-to'), 10);
+  const suffix = el.getAttribute('data-count-suffix') || '';
+  if (!target) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finish = () => { el.textContent = target + suffix; };
+  if (reduce || !('IntersectionObserver' in window)) { finish(); return; }
+  const run = () => {
+    const duration = 1400;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(eased * target) + (p >= 1 ? suffix : '');
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) { run(); io.disconnect(); }
+    });
+  }, { threshold: 0.6 });
+  io.observe(el);
+})();
