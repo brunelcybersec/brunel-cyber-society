@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "18 dec 2026",
+      title: "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      desc:  "Cybersecurity group TA393, also known as Bahamut, has been conducting highly targeted phishing campaigns against government, investment, and energy organisations in Saudi Arabia and the UAE, potentially on behalf of…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!xa7q!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26adc2a8-5c97-4253-a776-20a00115582b_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/uae-saudi-institutions-targeted-by"
+    },
+    {
       date:  "17 dec 2026",
       title: "Privacy Is Hard. NIST Updates Framework to Make It Easier",
       desc:  "The US National Institute of Standards and Technology (NIST) has released Privacy Framework 1.1 , updating its guidance to address growing privacy risks associated with AI, machine learning, and large language…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!jph8!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F887181e9-3322-4922-a13f-b9ab036753f3_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
-    },
-    {
-      date:  "09 dec 2026",
-      title: "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      desc:  "Researchers from Cyera demonstrated an exploit chain in Claude Cowork that could allow attackers to escape its isolated Linux sandbox and execute arbitrary commands on a user's host machine. By exploiting the Linux…",
-      tag:   "vuln",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!yQ8O!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69207289-8c8e-411b-8266-4c94abd5020b_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/linux-bug-enables-sandbox-escape"
     }
   ],
   /* CYBERTUTOR:END */
