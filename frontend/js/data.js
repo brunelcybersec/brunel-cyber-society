@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "19 dec 2026",
+      title: "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      desc:  "Small and medium-sized businesses (SMEs) are increasingly vulnerable to cyberattacks due to limited budgets, cybersecurity expertise, and growing dependence on digital technology, creating risks for entire supply…",
+      tag:   "policy",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!KWna!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F057a5fd1-1718-4ef9-a731-09188b1113cf_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/amid-increasing-attacks-small-businesses"
+    },
+    {
       date:  "18 dec 2026",
       title: "UAE, Saudi Institutions Targeted by Hackers for Hire",
       desc:  "Cybersecurity group TA393, also known as Bahamut, has been conducting highly targeted phishing campaigns against government, investment, and energy organisations in Saudi Arabia and the UAE, potentially on behalf of…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!Xmxk!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ead734a-7fc0-4f7d-bb3d-f09330ae8578_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
-    },
-    {
-      date:  "10 dec 2026",
-      title: "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      desc:  "Microsoft’s critical NemesIIS vulnerability (CVE-2026-142748), rated 9.8 on the CVSS scale, is already being exploited in widespread attacks less than 24 hours after its disclosure. The flaw affects .NET and ASP.NET…",
-      tag:   "vuln",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!jph8!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F887181e9-3322-4922-a13f-b9ab036753f3_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/critical-microsoft-nemesiis-flaw"
     }
   ],
   /* CYBERTUTOR:END */
