@@ -246,6 +246,24 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "21 dec 2026",
+      title: "How CISOs Are Compressing Post-Quantum Migration Plans",
+      desc:  "Organisations are accelerating their post-quantum cryptography (PQC) migration plans as AI-driven research raises concerns about weaknesses in existing encryption methods and the future risk of quantum computers…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!SuNt!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26747d78-b337-4bb8-89a9-1f2a3426a6ea_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/how-cisos-are-compressing-post-quantum"
+    },
+    {
+      date:  "20 dec 2026",
+      title: "What We Missed: Chinese Code Found in Air Force's Platform One",
+      desc:  "The US Air Force suspended access to its Platform One software delivery platform after researchers discovered Chinese code from companies including Alibaba, Tencent, Huawei and Baidu within 22 container images,…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!i1Vz!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba823d76-5583-4e34-9c03-3dc23e08a8d7_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/what-we-missed-chinese-code-found"
+    },
+    {
       date:  "19 dec 2026",
       title: "Amid Increasing Attacks, Small Businesses Need More Government Support",
       desc:  "Small and medium-sized businesses (SMEs) are increasingly vulnerable to cyberattacks due to limited budgets, cybersecurity expertise, and growing dependence on digital technology, creating risks for entire supply…",
@@ -307,24 +325,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!N5F3!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F156199b3-ed46-4b7f-a970-bd729aba0889_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/researchers-trick-offensive-ai-agents"
-    },
-    {
-      date:  "12 dec 2026",
-      title: "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      desc:  "GitHub has strengthened the security of GitHub Actions by restricting the risky pull_request_target trigger by default in affected public repositories, helping prevent software supply chain attacks that exploit…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!ZeZf!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9428e1cd-1fa4-4dd3-bdf4-5438aff4cdee_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/github-tightens-security-for-development"
-    },
-    {
-      date:  "11 dec 2026",
-      title: "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      desc:  "The NemesIIS vulnerability (CVE-2026-142748) is being rapidly exploited, with attackers targeting thousands of Microsoft IIS and ASP.NET servers worldwide just days after its disclosure. The critical flaw allows…",
-      tag:   "vuln",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!Xmxk!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ead734a-7fc0-4f7d-bb3d-f09330ae8578_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/nemesiis-exploitation-surges-as-attackers"
     }
   ],
   /* CYBERTUTOR:END */
