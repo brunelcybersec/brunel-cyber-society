@@ -246,6 +246,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "22 dec 2026",
+      title: "1Password Breach Illustrates the Dangers of Fake Interviews",
+      desc:  "The 2026 1Password breach highlights the growing danger of fake job interviews targeting developers. An attacker posing as a recruiter tricked an employee into downloading malware disguised as a coding challenge,…",
+      tag:   "breach",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!3Gf4!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F595852f5-9dc0-4d11-83c8-b8b8cb32befb_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/1password-breach-illustrates-the"
+    },
+    {
       date:  "21 dec 2026",
       title: "How CISOs Are Compressing Post-Quantum Migration Plans",
       desc:  "Organisations are accelerating their post-quantum cryptography (PQC) migration plans as AI-driven research raises concerns about weaknesses in existing encryption methods and the future risk of quantum computers…",
@@ -316,15 +325,6 @@ window.SITE_DATA = {
       tone:  "warm",
       image: "https://substackcdn.com/image/fetch/$s_!Me--!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3700ef96-35bd-4eee-89e2-45455a7e0b86_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/international-police-take-down-chaos"
-    },
-    {
-      date:  "13 dec 2026",
-      title: "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      desc:  "Researchers at Tracebit demonstrated how offensive AI agents can be distracted from hacking vulnerable AWS environments by introducing classic video games such as Tetris, Pong, and Frogger, offering fake access keys…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!N5F3!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F156199b3-ed46-4b7f-a970-bd729aba0889_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/researchers-trick-offensive-ai-agents"
     }
   ],
   /* CYBERTUTOR:END */
