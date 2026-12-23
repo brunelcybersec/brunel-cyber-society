@@ -500,6 +500,25 @@ h2 {
 .past-event { opacity: 0.72; }
 .past-event .date, .past-event .pill { color: var(--muted); }
 
+.event-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+.event-gallery img {
+  display: block;
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+}
+@media (max-width: 720px) {
+  .event-gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
 /* ---------- Freshers recap gallery ---------- */
 .freshers-recap { padding-top: 24px; }
 .freshers-gallery {

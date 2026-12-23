@@ -81,6 +81,9 @@ window.SITE_DATA = {
       start: "10:00",
       end: "18:00",
       location: "Michael Sterling 357, Brunel University London",
+      gallery: [
+        "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
+      ],
       preview: {
         pill: "hackathon",
         cap: "GLOBAL CHALLENGE HACKATHON",
