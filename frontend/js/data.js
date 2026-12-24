@@ -249,6 +249,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "23 dec 2026",
+      title: "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      desc:  "As organizations increasingly adopt AI, many struggle to enforce their governance policies and provide evidence that controls actually work. To address this gap, EC-Council launched the Certified AI Governance…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!cxLQ!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F930a806d-d061-44e3-b00e-0dc0c2b28eda_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/ai-auditors-are-training-up-to-find"
+    },
+    {
       date:  "22 dec 2026",
       title: "1Password Breach Illustrates the Dangers of Fake Interviews",
       desc:  "The 2026 1Password breach highlights the growing danger of fake job interviews targeting developers. An attacker posing as a recruiter tricked an employee into downloading malware disguised as a coding challenge,…",
@@ -319,15 +328,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!5mPW!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0744953-d814-4c4f-83e0-9178f46da1b5_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/us-government-agencies-hit-by-ai"
-    },
-    {
-      date:  "14 dec 2026",
-      title: "International Police Take Down Chaos Ransomware, Arrest 4",
-      desc:  "International law enforcement agencies have dismantled parts of the Chaos ransomware group , arresting four suspected members in Ukraine and seizing the group's infrastructure in Germany. Authorities estimate that…",
-      tag:   "malware",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!Me--!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3700ef96-35bd-4eee-89e2-45455a7e0b86_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/international-police-take-down-chaos"
     }
   ],
   /* CYBERTUTOR:END */
