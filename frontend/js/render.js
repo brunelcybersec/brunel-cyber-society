@@ -133,19 +133,37 @@
       : '';
     return (
       '<div class="preview"><div class="ev-card">' +
-        '<div class="ev-media' + (media ? ' ev-gallery' : '') + '">' + (media || fallbackVideo || fallbackImg) +
-          '<div class="ev-overlay">' +
-            (p.pill ? '<span class="ev-pill mono">[' + esc(p.pill) + ']</span>' : '') +
-            (p.cap ? '<div class="ev-cap mono">' + esc(p.cap) + '</div>' : '') +
-          '</div>' +
-        '</div>' +
-        '<div class="ev-body">' +
-          '<h4 class="ev-title">' + esc(p.title || '') + '</h4>' +
-          '<p class="ev-desc">' + esc(p.desc || '') + '</p>' +
-          (p.link ? '<a class="ev-more mono" href="' + attrUrl(p.link) + '"' + linkAttrs(p.link) + '>Read more →</a>' : '') +
-          (p.socialLink ? '<a class="ev-more mono" href="' + attrUrl(p.socialLink) + '"' + linkAttrs(p.socialLink) + '>View Instagram post ↗</a>' : '') +
-        '</div>' +
+      '<div class="ev-media' + (media ? ' ev-gallery' : '') + '">' + (media || fallbackVideo || fallbackImg) +
+      '<div class="ev-overlay">' +
+      (p.pill ? '<span class="ev-pill mono">[' + esc(p.pill) + ']</span>' : '') +
+      (p.cap ? '<div class="ev-cap mono">' + esc(p.cap) + '</div>' : '') +
+      '</div>' +
+      '</div>' +
+      '<div class="ev-body">' +
+      '<h4 class="ev-title">' + esc(p.title || '') + '</h4>' +
+      '<p class="ev-desc">' + esc(p.desc || '') + '</p>' +
+      (p.link ? '<a class="ev-more mono" href="' + attrUrl(p.link) + '"' + linkAttrs(p.link) + '>Read more →</a>' : '') +
+      (p.socialLink ? '<a class="ev-more mono" href="' + attrUrl(p.socialLink) + '"' + linkAttrs(p.socialLink) + '>View Instagram post ↗</a>' : '') +
+      '</div>' +
       '</div></div>'
+    );
+  }
+
+  /**
+   * Always-visible photo gallery under a past event (separate from the
+   * hover preview above). Shown only when the event has e.gallery, an
+   * array of image paths.
+   * @param {string[]} [images] Image paths from e.gallery.
+   * @returns {string} HTML, or "" when there are no images.
+   */
+  function galleryHtml(images) {
+    if (!images || !images.length) return '';
+    return (
+      '<div class="event-gallery">' +
+        images.map(function (src) {
+          return '<img src="' + attrUrl(src) + '" alt="" loading="lazy" decoding="async" data-hide-broken>';
+        }).join('') +
+      '</div>'
     );
   }
 
@@ -189,13 +207,12 @@
    */
   function eventRow(e) {
     const past = isPastEvent(e);
-    /* rows with a hover card are focusable, so keyboard and touch users can
-       open the card too (CSS :focus-within) */
     return (
       '<div class="event' + (e.preview ? ' has-preview' : '') + (past ? ' past-event' : '') + '"' +
         (e.preview ? ' tabindex="0"' : '') + '>' +
         '<span class="date">' + esc(e.when) + '<br>' + esc(e.where) + '</span>' +
         '<div class="event-main"><h3>' + esc(e.title) + '</h3><p>' + esc(e.desc) + '</p>' +
+          (past ? galleryHtml(e.gallery) : '') +
           previewHtml(e.preview) +
         '</div>' +
         pillHtml(e) +
@@ -212,11 +229,11 @@
   function postRow(p) {
     return (
       '<a class="post-card' + (p.image ? ' has-media' : '') + '" href="' + attrUrl(p.link || '#') + '"' + linkAttrs(p.link) + '>' +
-        mediaImg(p.image, 'post-thumb') +
-        '<p class="meta">[' + esc(p.tag) + '] · ' + esc(p.date) + '</p>' +
-        '<h3>' + esc(p.title) + '</h3>' +
-        '<p>' + esc(p.desc) + '</p>' +
-        '<span class="read">' + readLabel(p.link) + '</span>' +
+      mediaImg(p.image, 'post-thumb') +
+      '<p class="meta">[' + esc(p.tag) + '] · ' + esc(p.date) + '</p>' +
+      '<h3>' + esc(p.title) + '</h3>' +
+      '<p>' + esc(p.desc) + '</p>' +
+      '<span class="read">' + readLabel(p.link) + '</span>' +
       '</a>'
     );
   }
@@ -229,11 +246,11 @@
   function learnRow(l) {
     return (
       '<a class="learn-card" href="' + attrUrl(l.url) + '" target="_blank" rel="noopener">' +
-        '<span class="lc-top">' +
-          '<span class="lc-name">' + esc(l.name) + ' ↗</span>' +
-          (l.level ? '<span class="lc-level">' + esc(l.level) + '</span>' : '') +
-        '</span>' +
-        '<p class="lc-note">' + esc(l.note || '') + '</p>' +
+      '<span class="lc-top">' +
+      '<span class="lc-name">' + esc(l.name) + ' ↗</span>' +
+      (l.level ? '<span class="lc-level">' + esc(l.level) + '</span>' : '') +
+      '</span>' +
+      '<p class="lc-note">' + esc(l.note || '') + '</p>' +
       '</a>'
     );
   }
@@ -246,8 +263,8 @@
   function readRow(r) {
     return (
       '<a class="read-link" href="' + attrUrl(r.url) + '" target="_blank" rel="noopener">' +
-        '<span class="rl-name">' + esc(r.name) + ' ↗</span>' +
-        (r.note ? '<span class="rl-note">' + esc(r.note) + '</span>' : '') +
+      '<span class="rl-name">' + esc(r.name) + ' ↗</span>' +
+      (r.note ? '<span class="rl-note">' + esc(r.note) + '</span>' : '') +
       '</a>'
     );
   }
@@ -277,17 +294,17 @@
       : '';
     const duties = (m.duties && m.duties.length)
       ? '<ul class="duties">' +
-          m.duties.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') +
-        '</ul>'
+      m.duties.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') +
+      '</ul>'
       : '';
     return (
       '<div class="member ' + accent + '">' +
-        '<div class="avatar">' + esc(m.initials || '') + img + '</div>' +
-        name +
-        '<p class="role">' + esc(m.role || '') + '</p>' +
-        email +
-        bio +
-        duties +
+      '<div class="avatar">' + esc(m.initials || '') + img + '</div>' +
+      name +
+      '<p class="role">' + esc(m.role || '') + '</p>' +
+      email +
+      bio +
+      duties +
       '</div>'
     );
   }
@@ -300,13 +317,13 @@
   function featuredHtml(p) {
     return (
       '<a class="featured' + (p.image ? ' has-media' : '') + '" href="' + attrUrl(p.link || '#') + '"' + linkAttrs(p.link) + '>' +
-        mediaImg(p.image, 'featured-media') +
-        '<div class="featured-body">' +
-          '<p class="meta"><span class="featured-flag">featured</span>[' + esc(p.tag) + '] · ' + esc(p.date) + '</p>' +
-          '<h3>' + esc(p.title) + '</h3>' +
-          '<p>' + esc(p.desc) + '</p>' +
-          '<span class="read">' + readLabel(p.link) + '</span>' +
-        '</div>' +
+      mediaImg(p.image, 'featured-media') +
+      '<div class="featured-body">' +
+      '<p class="meta"><span class="featured-flag">featured</span>[' + esc(p.tag) + '] · ' + esc(p.date) + '</p>' +
+      '<h3>' + esc(p.title) + '</h3>' +
+      '<p>' + esc(p.desc) + '</p>' +
+      '<span class="read">' + readLabel(p.link) + '</span>' +
+      '</div>' +
       '</a>'
     );
   }
@@ -405,12 +422,12 @@
   renderList('hof-results', hof.results, function (r) {
     return (
       '<tr>' +
-        '<td><a href="' + attrUrl(r.link || '#') + '"' + linkAttrs(r.link) + '>' + esc(r.event) + '</a>' +
-          (r.organiser ? '<br><span class="mono hof-sub">' + esc(r.organiser) + '</span>' : '') + '</td>' +
-        '<td class="num">' + esc(r.dates) + '</td>' +
-        '<td>' + esc(r.team) + '</td>' +
-        '<td class="num"><strong>' + esc(r.rank) + '</strong> ' + esc(r.field) + '</td>' +
-        '<td class="num">' + esc(r.score) + '</td>' +
+      '<td><a href="' + attrUrl(r.link || '#') + '"' + linkAttrs(r.link) + '>' + esc(r.event) + '</a>' +
+      (r.organiser ? '<br><span class="mono hof-sub">' + esc(r.organiser) + '</span>' : '') + '</td>' +
+      '<td class="num">' + esc(r.dates) + '</td>' +
+      '<td>' + esc(r.team) + '</td>' +
+      '<td class="num"><strong>' + esc(r.rank) + '</strong> ' + esc(r.field) + '</td>' +
+      '<td class="num">' + esc(r.score) + '</td>' +
       '</tr>'
     );
   });
