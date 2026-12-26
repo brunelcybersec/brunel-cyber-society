@@ -53,6 +53,10 @@ window.SITE_DATA = {
       tag: "social",
       tone: "",
       date: "2026-09-28",
+      gallery: [
+        "/assets/events/meet-and-greet-intro-call-1.jpg",
+        "/assets/events/meet-and-greet-intro-call-2.jpg"
+      ],
       preview: {
         pill: "social",
         cap: "FIRST SOCIAL OF THE YEAR",
@@ -83,6 +87,12 @@ window.SITE_DATA = {
       location: "Michael Sterling 357, Brunel University London",
       gallery: [
         "/assets/events/winter-agentic-hackathon-2026-wide.jpg",
+        "/assets/events/winter-agentic-hackathon-2026-title.jpg",
+        "/assets/events/winter-agentic-hackathon-2026-room-1.jpg",
+        "/assets/events/winter-agentic-hackathon-2026-room-2.jpg",
+        "/assets/events/winter-agentic-hackathon-2026-prizes.jpg",
+        "/assets/events/winter-agentic-hackathon-2026-ideas.jpg",
+        "/assets/events/winter-agentic-hackathon-2026-crew.jpg"
       ],
       preview: {
         pill: "hackathon",
