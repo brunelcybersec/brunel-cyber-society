@@ -249,6 +249,24 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "26 dec 2026",
+      title: "F5 Bets Agent Intent Will Become a Critical Security Control",
+      desc:  "F5’s $700 million acquisition of AI security startup Zenity highlights a growing shift in enterprise cybersecurity: protecting AI agents requires governing their intent, not just controlling their permissions. While…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!utiM!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfd1abcd-136d-4dec-a767-b7d18dca0867_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/f5-bets-agent-intent-will-become"
+    },
+    {
+      date:  "25 dec 2026",
+      title: "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      desc:  "Artificial intelligence is accelerating vulnerability discovery for both cybercriminals and security teams, but insurers remain divided on whether this will lead to a significant increase in data breaches. While…",
+      tag:   "vuln",
+      tone:  "warm",
+      image: "https://substackcdn.com/image/fetch/$s_!MT_o!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbfad9d5-b781-485a-b208-23bb47ad984e_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/as-ai-finds-more-flaws-insurers-debate"
+    },
+    {
       date:  "23 dec 2026",
       title: "AI Auditors Are Training Up to Find Proof of Governance in Action",
       desc:  "As organizations increasingly adopt AI, many struggle to enforce their governance policies and provide evidence that controls actually work. To address this gap, EC-Council launched the Certified AI Governance…",
@@ -310,24 +328,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!hT8m!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2ae0a92-aff1-407b-810b-dcc0bf890e17_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/privacy-is-hard-nist-updates-framework"
-    },
-    {
-      date:  "16 dec 2026",
-      title: "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      desc:  "Amnesty International has accused cybersecurity firm Kryptos Logic, previously praised for helping stop the 2017 WannaCry ransomware outbreak, of supplying zero-day exploits to Intellexa, the maker of Predator…",
-      tag:   "malware",
-      tone:  "warm",
-      image: "https://substackcdn.com/image/fetch/$s_!zeZW!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffd8604b-c10f-418e-87b0-b94051441576_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/kryptos-logics-ties-to-intellexa"
-    },
-    {
-      date:  "15 dec 2026",
-      title: "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      desc:  "A threat actor exploited the critical Microsoft NemesIIS vulnerability (CVE-2026-142748) to compromise web servers across dozens of US government organizations, installing 150 hidden, password-protected web shells on…",
-      tag:   "ai",
-      tone:  "cool",
-      image: "https://substackcdn.com/image/fetch/$s_!5mPW!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc0744953-d814-4c4f-83e0-9178f46da1b5_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/us-government-agencies-hit-by-ai"
     }
   ],
   /* CYBERTUTOR:END */
