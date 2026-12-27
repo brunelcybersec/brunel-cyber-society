@@ -259,6 +259,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "27 dec 2026",
+      title: "Healthcare Gets New AI-Focused Playbooks",
+      desc:  "The Coalition for Health AI (CHAI) has introduced two cybersecurity playbooks to help healthcare organizations defend against increasingly fast AI-powered attacks while protecting critical patient care services.…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!chPc!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15d4977f-35e1-4d0b-ad1a-34a03dc233f3_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/healthcare-gets-new-ai-focused-playbooks"
+    },
+    {
       date:  "26 dec 2026",
       title: "F5 Bets Agent Intent Will Become a Critical Security Control",
       desc:  "F5’s $700 million acquisition of AI security startup Zenity highlights a growing shift in enterprise cybersecurity: protecting AI agents requires governing their intent, not just controlling their permissions. While…",
@@ -329,15 +338,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!xa7q!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26adc2a8-5c97-4253-a776-20a00115582b_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/uae-saudi-institutions-targeted-by"
-    },
-    {
-      date:  "17 dec 2026",
-      title: "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      desc:  "The US National Institute of Standards and Technology (NIST) has released Privacy Framework 1.1 , updating its guidance to address growing privacy risks associated with AI, machine learning, and large language…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!hT8m!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2ae0a92-aff1-407b-810b-dcc0bf890e17_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/privacy-is-hard-nist-updates-framework"
     }
   ],
   /* CYBERTUTOR:END */
