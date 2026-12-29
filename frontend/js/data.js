@@ -259,6 +259,24 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "29 dec 2026",
+      title: "A Tour of Hacktivism in the United States",
+      desc:  "Hacktivism involves using hacking techniques to promote political or social causes, including data leaks, website defacement and DDoS attacks. The discussion explores the evolving hacktivism landscape in the United…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!hlma!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefe4c2ef-3bc6-4f19-9286-8559af93fdcd_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/a-tour-of-hacktivism-in-the-united"
+    },
+    {
+      date:  "28 dec 2026",
+      title: "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      desc:  "The review of 2026 cybersecurity predictions reveals a mixed outcome: AI significantly lowered the barrier to sophisticated cyberattacks, digital sovereignty became a growing priority, and cyber-resilience gained…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!c6X6!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10de1f3a-62f8-489d-9f8e-fc8cf5f76253_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/re-evaluating-the-cyber-crystal-ball"
+    },
+    {
       date:  "27 dec 2026",
       title: "Healthcare Gets New AI-Focused Playbooks",
       desc:  "The Coalition for Health AI (CHAI) has introduced two cybersecurity playbooks to help healthcare organizations defend against increasingly fast AI-powered attacks while protecting critical patient care services.…",
@@ -320,24 +338,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!i1Vz!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba823d76-5583-4e34-9c03-3dc23e08a8d7_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/what-we-missed-chinese-code-found"
-    },
-    {
-      date:  "19 dec 2026",
-      title: "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      desc:  "Small and medium-sized businesses (SMEs) are increasingly vulnerable to cyberattacks due to limited budgets, cybersecurity expertise, and growing dependence on digital technology, creating risks for entire supply…",
-      tag:   "policy",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!KWna!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F057a5fd1-1718-4ef9-a731-09188b1113cf_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/amid-increasing-attacks-small-businesses"
-    },
-    {
-      date:  "18 dec 2026",
-      title: "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      desc:  "Cybersecurity group TA393, also known as Bahamut, has been conducting highly targeted phishing campaigns against government, investment, and energy organisations in Saudi Arabia and the UAE, potentially on behalf of…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!xa7q!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26adc2a8-5c97-4253-a776-20a00115582b_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/uae-saudi-institutions-targeted-by"
     }
   ],
   /* CYBERTUTOR:END */
