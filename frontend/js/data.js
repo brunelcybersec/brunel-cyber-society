@@ -259,6 +259,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "30 dec 2026",
+      title: "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      desc:  "The rapid adoption of AI in 2026 has created new cybersecurity risks, giving threat actors more opportunities to exploit vulnerabilities, misconfigured systems, and insecure AI technologies. Organisations can reduce…",
+      tag:   "ai",
+      tone:  "cool",
+      image: "https://substackcdn.com/image/fetch/$s_!6ilr!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ebaa358-36c0-4ffb-9ad5-0902b390c529_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/3-ai-adoption-risks-that-can-be-corrected"
+    },
+    {
       date:  "29 dec 2026",
       title: "A Tour of Hacktivism in the United States",
       desc:  "Hacktivism involves using hacking techniques to promote political or social causes, including data leaks, website defacement and DDoS attacks. The discussion explores the evolving hacktivism landscape in the United…",
@@ -329,15 +338,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!SuNt!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26747d78-b337-4bb8-89a9-1f2a3426a6ea_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/how-cisos-are-compressing-post-quantum"
-    },
-    {
-      date:  "20 dec 2026",
-      title: "What We Missed: Chinese Code Found in Air Force's Platform One",
-      desc:  "The US Air Force suspended access to its Platform One software delivery platform after researchers discovered Chinese code from companies including Alibaba, Tencent, Huawei and Baidu within 22 container images,…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!i1Vz!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba823d76-5583-4e34-9c03-3dc23e08a8d7_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/what-we-missed-chinese-code-found"
     }
   ],
   /* CYBERTUTOR:END */
