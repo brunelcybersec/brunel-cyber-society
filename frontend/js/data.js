@@ -259,6 +259,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "31 dec 2026",
+      title: "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      desc:  "Cyberattacks targeting Africa and Latin America increased significantly in 2026 as rapid digital transformation expanded opportunities for cybercriminals. Both regions face growing threats from ransomware, phishing,…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!G-un!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff33e01df-af6c-4a0a-a4de-8821578d891e_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/africa-latin-america-face-cyber-risks"
+    },
+    {
       date:  "30 dec 2026",
       title: "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
       desc:  "The rapid adoption of AI in 2026 has created new cybersecurity risks, giving threat actors more opportunities to exploit vulnerabilities, misconfigured systems, and insecure AI technologies. Organisations can reduce…",
@@ -329,15 +338,6 @@ window.SITE_DATA = {
       tone:  "",
       image: "https://substackcdn.com/image/fetch/$s_!3Gf4!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F595852f5-9dc0-4d11-83c8-b8b8cb32befb_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/1password-breach-illustrates-the"
-    },
-    {
-      date:  "21 dec 2026",
-      title: "How CISOs Are Compressing Post-Quantum Migration Plans",
-      desc:  "Organisations are accelerating their post-quantum cryptography (PQC) migration plans as AI-driven research raises concerns about weaknesses in existing encryption methods and the future risk of quantum computers…",
-      tag:   "news",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!SuNt!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26747d78-b337-4bb8-89a9-1f2a3426a6ea_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/how-cisos-are-compressing-post-quantum"
     }
   ],
   /* CYBERTUTOR:END */
