@@ -259,6 +259,15 @@ window.SITE_DATA = {
   /* CYBERTUTOR:START */
   posts: [
     {
+      date:  "01 jan 2027",
+      title: "The Good News: Cybersecurity's Bright Spots in 2026",
+      desc:  "Despite the many cyberattacks and security challenges in 2026, there were positive developments in cybersecurity. Awareness of cyber threats increased, encouraging individuals and organisations to adopt stronger…",
+      tag:   "news",
+      tone:  "",
+      image: "https://substackcdn.com/image/fetch/$s_!5Kas!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc3a0544-da83-453c-9736-169dafc476b7_1672x941.png",
+      link:  "https://mohammedzuoriki.substack.com/p/the-good-news-cybersecuritys-bright"
+    },
+    {
       date:  "31 dec 2026",
       title: "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       desc:  "Cyberattacks targeting Africa and Latin America increased significantly in 2026 as rapid digital transformation expanded opportunities for cybercriminals. Both regions face growing threats from ransomware, phishing,…",
@@ -329,15 +338,6 @@ window.SITE_DATA = {
       tone:  "cool",
       image: "https://substackcdn.com/image/fetch/$s_!cxLQ!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F930a806d-d061-44e3-b00e-0dc0c2b28eda_1672x941.png",
       link:  "https://mohammedzuoriki.substack.com/p/ai-auditors-are-training-up-to-find"
-    },
-    {
-      date:  "22 dec 2026",
-      title: "1Password Breach Illustrates the Dangers of Fake Interviews",
-      desc:  "The 2026 1Password breach highlights the growing danger of fake job interviews targeting developers. An attacker posing as a recruiter tricked an employee into downloading malware disguised as a coding challenge,…",
-      tag:   "breach",
-      tone:  "",
-      image: "https://substackcdn.com/image/fetch/$s_!3Gf4!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F595852f5-9dc0-4d11-83c8-b8b8cb32befb_1672x941.png",
-      link:  "https://mohammedzuoriki.substack.com/p/1password-breach-illustrates-the"
     }
   ],
   /* CYBERTUTOR:END */
